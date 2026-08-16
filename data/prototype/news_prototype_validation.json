@@ -1,0 +1,59 @@
+{
+  "path": "D:\\Projects\\financial-news-risk-monitor\\data\\prototype\\news_prototype.parquet",
+  "row_count": 25000,
+  "file_size_bytes": 26582123,
+  "missing_ticker": 0,
+  "missing_title": 0,
+  "missing_text": 0,
+  "date_min": "2015-01-01",
+  "date_max": "2023-12-16",
+  "duplicate_article_id_stock_symbol": 0,
+  "unique_tickers": 4669,
+  "year_counts": {
+    "2016": 3303,
+    "2019": 3357,
+    "2018": 3367,
+    "2020": 3325,
+    "2023": 1636,
+    "2017": 3319,
+    "2015": 3310,
+    "2022": 1663,
+    "2021": 1720
+  },
+  "sentiment_hint_counts": {
+    "negative_hint": 8258,
+    "positive_hint": 8391,
+    "neutral_hint": 8351
+  },
+  "body_counts": {
+    "title_only": 10003,
+    "title_plus_body": 14997
+  },
+  "columns": [
+    "article_id",
+    "event_group_id",
+    "source_row_id",
+    "date",
+    "stock_symbol",
+    "article_title",
+    "text",
+    "has_article_body",
+    "text_length",
+    "sentiment_hint"
+  ],
+  "valid": true,
+  "source_clean_parquet": "D:\\Projects\\financial-news-risk-monitor\\data\\processed\\fnspid_news_clean_2015_2023.parquet",
+  "target_rows": 25000,
+  "rows_seen_from_clean_dataset": 4536118,
+  "random_seed": 20260816,
+  "sampling_method": "deterministic reservoir sampling stratified by year, heuristic sentiment bucket, and title/body availability",
+  "duration_seconds": 236.24,
+  "disk_before": {
+    "d_free_gib": 16.4118,
+    "c_free_gib": 36.3293
+  },
+  "disk_after": {
+    "d_free_gib": 16.387,
+    "c_free_gib": 36.3649
+  }
+}

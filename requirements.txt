@@ -1,0 +1,16 @@
+huggingface_hub==1.27.0
+pyarrow==24.0.0
+numpy==2.5.2
+psutil==7.2.2
+torch==2.13.0
+transformers==5.15.0
+pandas==3.0.5
+fastapi==0.141.1
+uvicorn==0.52.3
+streamlit==1.61.1
+plotly==6.9.0
+pytest==9.1.1
+redis==8.1.0
+sentence-transformers==5.7.0
+SQLAlchemy==2.0.52
+psycopg[binary]==3.3.4

@@ -1,0 +1,123 @@
+{
+  "phase": "3D",
+  "scope": "Design only. No cleaned dataset was created.",
+  "input_dataset": {
+    "path": "D:\\Projects\\financial-news-risk-monitor\\data\\processed\\fnspid_news_2015_2023.parquet",
+    "rows": 5971447,
+    "columns": 12,
+    "date_min": "2015-01-01",
+    "date_max": "2023-12-31",
+    "size_gib": 4.45
+  },
+  "phase3c_evidence": {
+    "title_coverage_pct": 100.0,
+    "article_body_coverage_pct": 42.5704,
+    "title_only_pct": 57.4296,
+    "rows_with_stock_symbol": 4549833,
+    "rows_with_stock_symbol_pct": 76.1931,
+    "rows_without_stock_symbol": 1421614,
+    "rows_without_stock_symbol_pct": 23.8069,
+    "unique_tickers": 8510,
+    "unique_url_ticker_pairs_estimated": 4542347,
+    "unique_title_ticker_pairs_estimated": 4183528,
+    "unique_urls_with_multiple_tickers": 684646,
+    "unique_titles_with_multiple_tickers": 605903,
+    "duplicate_url_rows_estimated": 2336647,
+    "duplicate_title_rows_estimated": 2815375,
+    "duplicate_body_rows_estimated": 1222351,
+    "missing_ticker_rows_with_exploratory_known_ticker_mentions": 147900
+  },
+  "recommended_text_strategy": {
+    "primary_strategy": "title_plus_body_when_body_exists_otherwise_title",
+    "sentiment_text_rules": [
+      "If both title and Article body exist, construct text_used_for_sentiment from title plus article body with a separator.",
+      "If Article body is missing, use title only.",
+      "Do not use extractive summary fields as the default sentiment text.",
+      "Keep text_source_for_sentiment to identify title_only versus title_plus_body records.",
+      "During model evaluation, compare headline-only and title-plus-body on samples before full inference."
+    ],
+    "rationale": "Title coverage is 100%, while Article body coverage is only 42.57%. A title-only pipeline would throw away useful body context, while a body-only pipeline would discard most rows. The recommended strategy preserves complete coverage and uses richer text where available."
+  },
+  "deduplication_design": {
+    "dedup_level": "article_company_record",
+    "exact_duplicate": "Same normalized_url, ticker, normalized_title, published_at, and normalized article/body hash where present.",
+    "primary_rejection_rule": "Remove same normalized_url + ticker duplicates, keeping one canonical record.",
+    "likely_duplicate_rule": "Flag same ticker + normalized_title within a short time window and same ticker + body_hash matches for review or staged deduplication.",
+    "retain_rule": "Retain one canonical record per duplicate group, preferring records with Article body, non-empty publisher, non-empty author, longer usable text, and earliest timestamp.",
+    "multi_ticker_rule": "Do not collapse different tickers sharing a URL/title into one row; preserve separate article-company records with a shared event/group id.",
+    "do_not_do": [
+      "Do not deduplicate globally by URL alone.",
+      "Do not deduplicate globally by title alone.",
+      "Do not remove missing-ticker rows from the source corpus yet."
+    ]
+  },
+  "company_matching_hierarchy": [
+    {
+      "priority": 1,
+      "method": "source_stock_symbol",
+      "confidence": 1.0,
+      "description": "Use existing Stock_symbol when present and syntactically valid."
+    },
+    {
+      "priority": 2,
+      "method": "url_or_source_deterministic",
+      "confidence": 0.8,
+      "description": "Use deterministic ticker hints from URL/source only after validation."
+    },
+    {
+      "priority": 3,
+      "method": "title_explicit_ticker",
+      "confidence": 0.7,
+      "description": "Use explicit ticker patterns in title/body such as '(AAPL)' or 'NASDAQ:AAPL' after false-positive checks."
+    },
+    {
+      "priority": 4,
+      "method": "company_name_dictionary",
+      "confidence": 0.6,
+      "description": "Use a validated local ticker/company dictionary if introduced later."
+    },
+    {
+      "priority": 5,
+      "method": "semantic_matching_optional",
+      "confidence": 0.3,
+      "description": "Use Sentence Transformers only for ambiguous/unmatched cases if deterministic matching is insufficient."
+    },
+    {
+      "priority": 99,
+      "method": "unresolved",
+      "confidence": 0.0,
+      "description": "Keep article but exclude from company-level scoring until resolved."
+    }
+  ],
+  "sentence_transformer_decision": {
+    "category": "OPTIONAL / USE ONLY FOR AMBIGUOUS CASES",
+    "reason": "Existing Stock_symbol covers 76.19% of rows and should be the core company association mechanism. Deterministic matching may help a subset of the 23.81% missing-ticker rows. Semantic embeddings are not required for the first clean NLP dataset or the core company-level sentiment pipeline."
+  },
+  "retention_estimates": {
+    "raw_2015_2023_rows": 5971447,
+    "company_scoring_v1_input_existing_ticker_rows": 4549833,
+    "after_exact_url_ticker_dedup_estimate": 4542347,
+    "after_more_aggressive_title_ticker_dedup_estimate": 4183528,
+    "recommended_phase4_expected_article_company_records": "approximately 4.18M to 4.54M tickered article-company records, depending on final duplicate strictness",
+    "unresolved_missing_ticker_rows_to_keep_but_exclude_from_scoring": 1421614,
+    "exploratory_missing_ticker_candidates_for_later_deterministic_matching": 147900
+  },
+  "storage_recommendation": {
+    "format": "Parquet with ZSTD compression",
+    "location": "D:\\Projects\\financial-news-risk-monitor\\data\\processed",
+    "file_name_proposed": "fnspid_nlp_input_2015_2023.parquet",
+    "do_not_create_yet": true,
+    "reason": "Parquet is compact, typed, splittable enough for batch processing, and already proven safe on this machine. CSV would be too large; PostgreSQL should be used later for application-serving tables, not as the first intermediate NLP artifact."
+  },
+  "next_phase": {
+    "recommended": "Phase 3E or Phase 4 should implement a small pilot clean NLP dataset builder first, validate deduplication/company matching decisions, then ask for approval before full clean dataset creation.",
+    "explicitly_not_done": [
+      "No full cleaned NLP dataset created",
+      "No NLP model inference",
+      "No FinBERT or ModernFinBERT installed",
+      "No Sentence Transformers installed",
+      "No stock data used",
+      "No app/database/dashboard work"
+    ]
+  }
+}

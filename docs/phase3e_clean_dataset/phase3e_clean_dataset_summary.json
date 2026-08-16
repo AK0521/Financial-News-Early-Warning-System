@@ -1,0 +1,515 @@
+{
+  "phase": "3E",
+  "output_path": "D:\\Projects\\financial-news-risk-monitor\\data\\processed\\fnspid_news_clean_2015_2023.parquet",
+  "before": {
+    "source_path": "D:\\Projects\\financial-news-risk-monitor\\data\\processed\\fnspid_news_2015_2023.parquet",
+    "source_size_bytes": 4776261318,
+    "source_mtime_ns": 1786632257781288300,
+    "source_rows": 5971447,
+    "source_columns": [
+      "Unnamed: 0",
+      "Date",
+      "Article_title",
+      "Stock_symbol",
+      "Url",
+      "Publisher",
+      "Author",
+      "Article",
+      "Lsa_summary",
+      "Luhn_summary",
+      "Textrank_summary",
+      "Lexrank_summary"
+    ],
+    "raw_path": "D:\\Projects\\financial-news-risk-monitor\\data\\raw\\nasdaq_exteral_data.csv",
+    "raw_size_bytes": 23232979597,
+    "raw_mtime_ns": 1786573066751983200,
+    "d_free_before_bytes": 25335582720,
+    "c_free_before_bytes": 9335148544,
+    "source_size_gib": 4.4482,
+    "raw_size_gib": 21.6374,
+    "d_free_before_gib": 23.5956,
+    "c_free_before_gib": 8.694
+  },
+  "build": {
+    "duration_seconds": 3026.97,
+    "source_rows": 5971447,
+    "tickered_rows": 4549833,
+    "unresolved_rows": 1421614,
+    "outside_date_rows": 0,
+    "clean_rows": 4536118,
+    "duplicate_article_company_rows": 13715,
+    "skipped_empty_title_or_text": 0,
+    "unique_article_ids": 2213555,
+    "unique_event_groups": 2213555,
+    "unique_stock_symbols": 8510,
+    "multi_ticker_article_groups": 684646,
+    "body_present_rows": 2268527,
+    "title_only_rows": 2267591,
+    "text_source_counts": {
+      "title_plus_body": 2268527,
+      "title_only": 2267591
+    },
+    "identity_method_counts": {
+      "url": 4536118
+    },
+    "clean_year_counts": {
+      "2015": 518573,
+      "2016": 505797,
+      "2017": 456332,
+      "2018": 653956,
+      "2019": 637008,
+      "2020": 350644,
+      "2021": 181209,
+      "2022": 279478,
+      "2023": 953121
+    },
+    "top_clean_symbols": [
+      {
+        "stock_symbol": "BABA",
+        "rows": 11546
+      },
+      {
+        "stock_symbol": "NVDA",
+        "rows": 11191
+      },
+      {
+        "stock_symbol": "INTC",
+        "rows": 11140
+      },
+      {
+        "stock_symbol": "TSLA",
+        "rows": 10587
+      },
+      {
+        "stock_symbol": "WFC",
+        "rows": 10483
+      },
+      {
+        "stock_symbol": "BROGW",
+        "rows": 10456
+      },
+      {
+        "stock_symbol": "GILD",
+        "rows": 10122
+      },
+      {
+        "stock_symbol": "BPYPO",
+        "rows": 9979
+      },
+      {
+        "stock_symbol": "GOOG",
+        "rows": 9930
+      },
+      {
+        "stock_symbol": "DIS",
+        "rows": 9644
+      },
+      {
+        "stock_symbol": "BHFAL",
+        "rows": 9614
+      },
+      {
+        "stock_symbol": "T",
+        "rows": 9463
+      },
+      {
+        "stock_symbol": "AAPL",
+        "rows": 9338
+      },
+      {
+        "stock_symbol": "AMD",
+        "rows": 9139
+      },
+      {
+        "stock_symbol": "PMAY",
+        "rows": 9056
+      },
+      {
+        "stock_symbol": "ACGLO",
+        "rows": 9014
+      },
+      {
+        "stock_symbol": "DNOV",
+        "rows": 8990
+      },
+      {
+        "stock_symbol": "GSEE",
+        "rows": 8966
+      },
+      {
+        "stock_symbol": "CLSN",
+        "rows": 8894
+      },
+      {
+        "stock_symbol": "FDEV",
+        "rows": 8891
+      },
+      {
+        "stock_symbol": "OCFCP",
+        "rows": 8832
+      },
+      {
+        "stock_symbol": "PFFL",
+        "rows": 8822
+      },
+      {
+        "stock_symbol": "MSFT",
+        "rows": 8737
+      },
+      {
+        "stock_symbol": "GS",
+        "rows": 8730
+      },
+      {
+        "stock_symbol": "HCRB",
+        "rows": 8722
+      }
+    ],
+    "sample_records": [
+      {
+        "event_group_id": "art_0594416d53ac8e7495c26f0e",
+        "article_id": "art_0594416d53ac8e7495c26f0e",
+        "article_datetime": "2019-03-07 00:00:00 UTC",
+        "date": "2019-03-07",
+        "stock_symbol": "OIH",
+        "article_title": "Open Insights: EIA's Weekly Petroleum Report (03/01/19)",
+        "article_body": "",
+        "text": "Open Insights: EIA's Weekly Petroleum Report (03/01/19)",
+        "publisher": "Seeking Alpha",
+        "author": "",
+        "url": "https://seekingalpha.com/article/4246886-open-insights-eias-weekly-petroleum-report-03-01-19?source=partner_benzinga",
+        "source_row_id": "fnspid_parquet_row:4310249",
+        "has_article_body": false,
+        "text_length": 55
+      },
+      {
+        "event_group_id": "art_75d48ad6f4a5befa035c6c5a",
+        "article_id": "art_75d48ad6f4a5befa035c6c5a",
+        "article_datetime": "2019-10-21 00:00:00 UTC",
+        "date": "2019-10-21",
+        "stock_symbol": "HAL",
+        "article_title": "Energy Sector Update for 10/21/2019: EC,HAL,MDR",
+        "article_body": "Top Energy Stocks\nXOM +1.41%\nCVX +1.57%\nCOP +3.09%\nSLB +4.16%\nOXY +0.89%\nEnergy stocks were sharply higher this afternoon, with the NYSE Energy Sector Index rising over 1.4% while shares of energy companies in the S&P 500 were up more than 1.7% as a group. West Texas Intermediate crude oil for November delivery was slipping 68 cents to $53.10 per barrel in New York while the global benchmark Brent crude December contract was declining 74 cents to $58.68 per barrel. November natural gas futures were 9 cents lower at $2.23 per 1 million BTU. Among energy-related ETFs, the United States Oil Fund was down about 0.5% while the United States Natural Gas fund was sinking around 3.9%. The Philadelphia Oil Service Sector index was posting a 3.7% advance.\nAmong energy stocks moving on news:\n(-) Ecopetrol SA (EC) declined fractionally after the Columbian energy major Monday said it was acquiring a 30% stake in the Gato do Mato discovery in Brazil's Santos Basin from a Royal Dutch Shell (RDS-A,RDS-B) subsidiary. Under the deal, Shell will retain a 50% stake and continue as operator while French oil and gas giant Total SA will own the remaining 20% stake. Ecopetrol is expecting its share will grow to around 20,000 barrels of crude oil per day by 2025. Financial terms of the transaction were not disclosed.\nIn other sector news:\n(+) Halliburton (HAL) rose 7% after Monday reporting Q3 net income of $0.34 per share, matching Wall Street estimates and the oilfield-services giant also saying it still was confident its international operations will grow in high single-percentage digits this year.\n(-) McDermott International (MDR) dropped over 11% this afternoon, reversing a 29% advance soon after Monday's opening bell that followed the oilfield-services company saying it secured access to up to $1.7 billion of additional financing. Under the terms of the agreement, McDermott will have immediate access to $650 million of financing consisting of a $550 million term loan and a $100 million letter of credit, before reduction for related transaction fees and costs.\nThe views and opinions expressed herein are the views and opinions of the author and do not necessarily reflect those of Nasdaq, Inc.",
+        "text": "Energy Sector Update for 10/21/2019: EC,HAL,MDR [SEP] Top Energy Stocks XOM +1.41% CVX +1.57% COP +3.09% SLB +4.16% OXY +0.89% Energy stocks were sharply higher this afternoon, with the NYSE Energy Sector Index rising over 1.4% while shares of energy companies in the S&P 500 were up more than 1.7% as a group. West Texas Intermediate crude oil for November delivery was slipping 68 cents to $53.10 per barrel in New York while the global benchmark Brent crude December contract was declining 74 cents to $58.68 per barrel. November natural gas futures were 9 cents lower at $2.23 per 1 million BTU. Among energy-related ETFs, the United States Oil Fund was down about 0.5% while the United States Natural Gas fund was sinking around 3.9%. The Philadelphia Oil Service Sector index was posting a 3.7% advance. Among energy stocks moving on news: (-) Ecopetrol SA (EC) declined fractionally after the Columbian energy major Monday said it was acquiring a 30% stake in the Gato do Mato discovery in Brazil's Santos Basin from a Royal Dutch Shell (RDS-A,RDS-B) subsidiary. Under the deal, Shell will retain a 50% stake and continue as operator while French oil and gas giant Total SA will own the remaining 20% stake. Ecopetrol is expecting its share will grow to around 20,000 barrels of crude oil per day by 2025. Financial terms of the transaction were not disclosed. In other sector news: (+) Halliburton (HAL) rose 7% after Monday reporting Q3 net income of $0.34 per share, matching Wall Street estimates and the oilfield-services giant also saying it still was confident its international operations will grow in high single-percentage digits this year. (-) McDermott International (MDR) dropped over 11% this afternoon, reversing a 29% advance soon after Monday's opening bell that followed the oilfield-services company saying it secured access to up to $1.7 billion of additional financing. Under the terms of the agreement, McDermott will have immediate access to $650 million of financing consisting of a $550 million term loan and a $100 million letter of credit, before reduction for related transaction fees and costs. The views and opinions expressed herein are the views and opinions of the author and do not necessarily reflect those of Nasdaq, Inc.",
+        "publisher": "",
+        "author": "",
+        "url": "https://www.nasdaq.com/articles/energy-sector-update-for-10-21-2019%3A-echalmdr-2019-10-21",
+        "source_row_id": "fnspid_source_row:1231935.0",
+        "has_article_body": true,
+        "text_length": 2264
+      },
+      {
+        "event_group_id": "art_cdb168e71ea7f212821fbb22",
+        "article_id": "art_cdb168e71ea7f212821fbb22",
+        "article_datetime": "2019-04-29 00:00:00 UTC",
+        "date": "2019-04-29",
+        "stock_symbol": "IIN",
+        "article_title": "IntriCon Q1 EPS $0.08 Misses $0.1 Estimate, Sales $30.109M Beat $29.91M Estimate",
+        "article_body": "",
+        "text": "IntriCon Q1 EPS $0.08 Misses $0.1 Estimate, Sales $30.109M Beat $29.91M Estimate",
+        "publisher": "Benzinga Newsdesk",
+        "author": "",
+        "url": "https://www.benzinga.com/news/earnings/19/04/13619515/intricon-q1-eps-0-08-misses-0-1-estimate-sales-30-109m-beat-29-91m-estimate",
+        "source_row_id": "fnspid_parquet_row:2643195",
+        "has_article_body": false,
+        "text_length": 80
+      },
+      {
+        "event_group_id": "art_92786d26be6b9edb992450eb",
+        "article_id": "art_92786d26be6b9edb992450eb",
+        "article_datetime": "2019-01-30 00:00:00 UTC",
+        "date": "2019-01-30",
+        "stock_symbol": "VPU",
+        "article_title": "Benzinga Pro Mid-Day Price Check For Sector ETFs: Tech (XLK) Up 2.1%, Industrials (VIS) Up 1.1%, Energy (XLE) Up 0.8%, Staples (VDC) Up 0.5%, Utilities (VPU) Up 0.4%, Financials (XLF) Up 0.3%, Retail ETF (XRT) Up 0.3%",
+        "article_body": "",
+        "text": "Benzinga Pro Mid-Day Price Check For Sector ETFs: Tech (XLK) Up 2.1%, Industrials (VIS) Up 1.1%, Energy (XLE) Up 0.8%, Staples (VDC) Up 0.5%, Utilities (VPU) Up 0.4%, Financials (XLF) Up 0.3%, Retail ETF (XRT) Up 0.3%",
+        "publisher": "Benzinga Newsdesk",
+        "author": "",
+        "url": "https://www.benzinga.com/etfs/sector-etfs/19/01/13066514/benzinga-pro-mid-day-price-check-for-sector-etfs-tech-xlk-up-2-1-ind",
+        "source_row_id": "fnspid_parquet_row:3021694",
+        "has_article_body": false,
+        "text_length": 217
+      },
+      {
+        "event_group_id": "art_c043a0dcce6339e9cfd7463e",
+        "article_id": "art_c043a0dcce6339e9cfd7463e",
+        "article_datetime": "2017-02-23 00:00:00 UTC",
+        "date": "2017-02-23",
+        "stock_symbol": "WB",
+        "article_title": "Tesla Inc (TSLA) Is Making a Giant Push in Its Supercharger Network",
+        "article_body": "InvestorPlace - Stock Market News, Stock Advice & Trading Tips\nTesla Inc (NASDAQ: TSLA ) has already run into issues with congestion at Supercharger locations. There are also areas of the country where charge stations are few and far between. With the affordable Model 3 on track to go into mass production in September, what is now an annoyance to customers could quickly become a real problem.\nSource: Shutterstock\nTesla is getting ahead of the issue by accelerating the growth of its Supercharger network, with plans to double the number of North American Supercharger locations in 2017.\nTesla's Supercharger Network Is Critical to EVs' Success\nTransitioning from gasoline-fueled automobiles to electric cars isn't just a matter of convincing consumers to spend a little more on the initial purchase price. The technology, green cred and especially the potential long-term fuel savings go a long way toward overcoming any initial sticker shock.\nThe big problem is range anxiety.\n7 Marvelous Mid-Cap Stocks to Buy for the Best of All Worlds\nRegular drivers don't worry about running out of gas because there is a vast network of gas stations across the country. With an estimated 150,000 gas stations in the U.S. (in 2015), you are seldom more than a few minutes away from being able to refuel. Once there, it's typically five or 10 minutes to gas up, pay and be back on the road.\nElectric cars like those made by TSLA have the advantage of being able to be charged at home, but that takes a long time. According to Tesla's figures, half an hour on a home charger gets about 27 miles of driving range. And that doesn't help when you're traveling.\nThe company has been building up a Supercharger network that takes on the role of gas stations. A Supercharger is capable of adding 270 miles of driving range in 30 minutes, and can fully charge a Tesla Model S with 90 kWh battery in roughly 75 minutes.\nEach Supercharger location is estimated to cost TSLA between $100k and $175k to build, taking 12-20 weeks to complete.\nTSLA Will Double Its North American Locations in 2017\nTesla's Supercharger network has two challenges.\nFirst, it is much, much thinner than the nation's network of gas stations. In all of the U.S. Canada and Mexico, Tesla currently has just 373 Supercharger locations , with 2,636 connections. Many of those Supercharger locations are concentrated on the east and west coasts.\nThen there is the charging time. While filling your car with enough gas to go 500 miles might take five or 10 minutes, fully charging a base Model S takes 75 minutes.\nWith Tesla ownership limited to early adopters with relatively deep pockets, the sparse Supercharger network has mostly been an annoyance - something Tesla owners learn to work around. With the Model 3 slated to go into production in September and kick off a wave of mass market Tesla ownership, those annoyances risk becoming a serious problem.\nEarly adopters may be willing to work around challenges, but average consumers quickly turn against a product that requires them to jump through hoops.\nIn its full-year 2016 update letter to investors, TSLA announced that is tackling the issue :\n\"We plan to accelerate expansion of the Supercharger network this year, starting with doubling our number of North American Supercharger locations in 2017.\"\nExpansion and New Charging Policies\nDoubling the number of North American Supercharger locations helps to address range anxiety by filling in some of those areas on the map that are currently blank. Since each location has multiple Superchargers, it also significantly expands the number of Tesla cars that can be charging at any given time.\nTesla can't do much about the time needed to charge one of its cars - at least with current technology - but it has implemented several policies in the past few months to help deal with congestion at its Supercharger network.\nWeibo Corp (ADR) (WB) Stock Goes Cold Despite Hot Q4 Earnings\nIn December, TSLA announced an idle fee (billed by the minute) would be charged to Tesla owners who parked their vehicles at Superchargers and left them connected. Then in January it announced the end of unlimited free Supercharger access for new Tesla buyers going forward.\nWith close to 400,000 of the $35k Model 3s pre-ordered - and a goal of producing 500k electric vehicles a year by 2018 - the pressure is on TSLA to ensure its Supercharger network can meet the coming flood of demand. The policy changes will help, but ultimately Tesla needs to expand its network of chargers to provide the coverage and availability drivers expect.\nDoubling the number of North American Supercharger locations this year will be costly, but is a necessary move for Tesla to go mass market.\nAs of this writing, Brad Moon did not hold a position in any of the aforementioned securities.\nMore From InvestorPlace\nApple Inc. (AAPL) iPhone 8 Camera Will Be Revolutionary\nWWDC 2017: Here's What Apple Inc. Might Reveal\n7 Ultra-Cheap Value Stocks to Buy Now\nThe post Tesla Inc (TSLA) Is Making a Giant Push in Its Supercharger Network appeared first on InvestorPlace .\nThe views and opinions expressed herein are the views and opinions of the author and do not necessarily reflect those of Nasdaq, Inc.\nThe views and opinions expressed herein are the views and opinions of the author and do not necessarily reflect those of Nasdaq, Inc.",
+        "text": "Tesla Inc (TSLA) Is Making a Giant Push in Its Supercharger Network [SEP] InvestorPlace - Stock Market News, Stock Advice & Trading Tips Tesla Inc (NASDAQ: TSLA ) has already run into issues with congestion at Supercharger locations. There are also areas of the country where charge stations are few and far between. With the affordable Model 3 on track to go into mass production in September, what is now an annoyance to customers could quickly become a real problem. Source: Shutterstock Tesla is getting ahead of the issue by accelerating the growth of its Supercharger network, with plans to double the number of North American Supercharger locations in 2017. Tesla's Supercharger Network Is Critical to EVs' Success Transitioning from gasoline-fueled automobiles to electric cars isn't just a matter of convincing consumers to spend a little more on the initial purchase price. The technology, green cred and especially the potential long-term fuel savings go a long way toward overcoming any initial sticker shock. The big problem is range anxiety. 7 Marvelous Mid-Cap Stocks to Buy for the Best of All Worlds Regular drivers don't worry about running out of gas because there is a vast network of gas stations across the country. With an estimated 150,000 gas stations in the U.S. (in 2015), you are seldom more than a few minutes away from being able to refuel. Once there, it's typically five or 10 minutes to gas up, pay and be back on the road. Electric cars like those made by TSLA have the advantage of being able to be charged at home, but that takes a long time. According to Tesla's figures, half an hour on a home charger gets about 27 miles of driving range. And that doesn't help when you're traveling. The company has been building up a Supercharger network that takes on the role of gas stations. A Supercharger is capable of adding 270 miles of driving range in 30 minutes, and can fully charge a Tesla Model S with 90 kWh battery in roughly 75 minutes. Each Supercharger location is estimated to cost TSLA between $100k and $175k to build, taking 12-20 weeks to complete. TSLA Will Double Its North American Locations in 2017 Tesla's Supercharger network has two challenges. First, it is much, much thinner than the nation's network of gas stations. In all of the U.S. Canada and Mexico, Tesla currently has just 373 Supercharger locations , with 2,636 connections. Many of those Supercharger locations are concentrated on the east and west coasts. Then there is the charging time. While filling your car with enough gas to go 500 miles might take five or 10 minutes, fully charging a base Model S takes 75 minutes. With Tesla ownership limited to early adopters with relatively deep pockets, the sparse Supercharger network has mostly been an annoyance - something Tesla owners learn to work around. With the Model 3 slated to go into production in September and kick off a wave of mass market Tesla ownership, those annoyances risk becoming a serious problem. Early adopters may be willing to work around challenges, but average consumers quickly turn against a product that requires them to jump through hoops. In its full-year 2016 update letter to investors, TSLA announced that is tackling the issue : \"We plan to accelerate expansion of the Supercharger network this year, starting with doubling our number of North American Supercharger locations in 2017.\" Expansion and New Charging Policies Doubling the number of North American Supercharger locations helps to address range anxiety by filling in some of those areas on the map that are currently blank. Since each location has multiple Superchargers, it also significantly expands the number of Tesla cars that can be charging at any given time. Tesla can't do much about the time needed to charge one of its cars - at least with current technology - but it has implemented several policies in the past few months to help deal with congestion at its Supercharger network. Weibo Corp (ADR) (WB) Stock Goes Cold Despite Hot Q4 Earnings In December, TSLA announced an idle fee (billed by the minute) would be charged to Tesla owners who parked their vehicles at Superchargers and left them connected. Then in January it announced the end of unlimited free Supercharger access for new Tesla buyers going forward. With close to 400,000 of the $35k Model 3s pre-ordered - and a goal of producing 500k electric vehicles a year by 2018 - the pressure is on TSLA to ensure its Supercharger network can meet the coming flood of demand. The policy changes will help, but ultimately Tesla needs to expand its network of chargers to provide the coverage and availability drivers expect. Doubling the number of North American Supercharger locations this year will be costly, but is a necessary move for Tesla to go mass market. As of this writing, Brad Moon did not hold a position in any of the aforementioned securities. More From InvestorPlace Apple Inc. (AAPL) iPhone 8 Camera Will Be Revolutionary WWDC 2017: Here's What Apple Inc. Might Reveal 7 Ultra-Cheap Value Stocks to Buy Now The post Tesla Inc (TSLA) Is Making a Giant Push in Its Supercharger Network appeared first on InvestorPlace . The views and opinions expressed herein are the views and opinions of the author and do not necessarily reflect those of Nasdaq, Inc. The views and opinions expressed herein are the views and opinions of the author and do not necessarily reflect those of Nasdaq, Inc.",
+        "publisher": "",
+        "author": "",
+        "url": "https://www.nasdaq.com/articles/tesla-inc-tsla-is-making-a-giant-push-in-its-supercharger-network-2017-02-23",
+        "source_row_id": "fnspid_source_row:2329321.0",
+        "has_article_body": true,
+        "text_length": 5437
+      },
+      {
+        "event_group_id": "art_71361c896cdc725344e1e37e",
+        "article_id": "art_71361c896cdc725344e1e37e",
+        "article_datetime": "2016-12-20 00:00:00 UTC",
+        "date": "2016-12-20",
+        "stock_symbol": "FDX",
+        "article_title": "FedEx Q2 Earnings Miss As Margins Shrink; Shares Drop Late",
+        "article_body": "",
+        "text": "FedEx Q2 Earnings Miss As Margins Shrink; Shares Drop Late",
+        "publisher": "Investor's Business Daily",
+        "author": "",
+        "url": "http://www.investors.com/news/fedex-reports-q2-earnings-amid-holiday-deluge/?ven=BenzingaCP&src=AURLAAM",
+        "source_row_id": "fnspid_parquet_row:3828065",
+        "has_article_body": false,
+        "text_length": 58
+      },
+      {
+        "event_group_id": "art_a01c532862fa343d95044f29",
+        "article_id": "art_a01c532862fa343d95044f29",
+        "article_datetime": "2016-02-08 00:00:00 UTC",
+        "date": "2016-02-08",
+        "stock_symbol": "PM",
+        "article_title": "5 Things Philip Morris International's Management Wants You to Know",
+        "article_body": "Image source: Philip Morris International.\nThe fourth-quarter results that Philip Morris International reported in early February once again highlighted the battle that the global tobacco giant is fighting to sustain its profit growth. Even though the strong dollar continues to hit earnings and revenue, Philip Morris has nevertheless looked for ways to continue to grow. In their quarterly conference call, CEO Andre Calantzopoulos and his management team talked about some of the most important aspects of Philip Morris International's current condition. Let's look more closely at some of what Calantzopoulos said.\n\"Our full-year 2015 results confirm that our business fundamentals are strong and that the incremental investments that we made throughout the year and in the fourth quarter in particular should further reinforce our momentum in 2016.\"\nPhilip Morris didn't make every investor happy with its results, which included a 1% drop in cigarette shipment volumes and double-digit declines in net revenue and adjusted operating income. Nevertheless, Calantzopoulos highlighted the fact that those top- and bottom-line hits would have turned into solid growth without the strength of the U.S. dollar. Fundamentally, market share gains and moves to innovate on the marketing side of the business have resulted in better results. Once currency issues stop impeding the company's progress, Philip Morris looks poised for solid growth.\n\"Pricing was the key driver of our full-year 2015 financial performance.\"\nSuccess in managing to raise prices has been Philip Morris International's go-to strategy for years, and 2015 once again showed the payoff from that business model. Pricing increases added $2.1 billion to revenue last year. Calantzopoulos sees that trend continuing, and although the pricing gains included a one-time rise in Korea that won't repeat in 2016, he still believes that strong pricing-led contributions from all four of its major regions should add another 6% to revenue this year.\n\"During the year, we expanded the geographic presence of iQOS in our 2014 city launch markets.\"\nPhilip Morris remains committed to reduced-risk products, and the company has extended its partnership with former parent Altria Group to collaborate on various reduced-risk product initiatives, granting Altria the right to commercialize Philip Morris products in the U.S. market where Altria operates. Internationally, the iQOS heat-not-burn technology has been the keystone of Philip Morris' strategy, and in the first two test markets the company entered, expansion in Japan has reached 60% of the adult smoker population and moves in Italy have gone beyond Milan to Rome and other major cities. Philip Morris has also launched in major Swiss cities as well as Moscow, Lisbon, and Bucharest. Overall, Philip Morris expects iQOS availability for 20 different markets by the end of this year, highlighting the priority of the iQOS program.\n\"I must say that I'm positively surprised by elasticities rather than the opposite. They come more on our side than I thought.\"\nGlobal economic worries have some investors concerned about Philip Morris' ability to keep sales from falling. Yet Calantzapoulos' comments show that he hasn't seen much damage to his business from poor economic conditions, and customers appear committed to sticking with Philip Morris regardless of any weakening in the economies in which the company operates. Given how Altria Group has benefited from lower gas prices in the U.S., it's surprising to see Philip Morris relatively unconcerned about any potential negative impact on disposable income globally.\n\"The impact of plain packaging on Australia down-trading is extremely difficult to estimate.\"\nPhilip Morris has had to deal with several countries seeking to impose plain-packaging restrictions that prevent the company from using its own images on cigarette packs. Some analysts figure that looking at what's happening in Australia could be a guide for what might occur elsewhere, but Calantzopoulos noted that even at the lower-end of the cigarette market in Australia, margins are relatively high compared to how the low-end cigarette prices behave in other markets. In general, though, the CEO doesn't expect many smokers to switch to cheaper cigarettes even if plain packaging shows up in other jurisdictions.\nPhilip Morris enters 2016 on a strong footing, and the company has high hopes to keep up its momentum throughout the year. If it keeps following the same successful business model, then Philip Morris has the ability to give shareholders solid returns this year and beyond.\nThe next billion-dollar iSecret\nThe world's biggest tech company forgot to show you something at its recent event, but a few Wall Street analysts and the Fool didn't miss a beat: There's a small company that's powering their brand-new gadgets and the coming revolution in technology. And we think its stock price has nearly unlimited room to run for early in-the-know investors! To be one of them, just click here .\nThe article 5 Things Philip Morris International's Management Wants You to Know originally appeared on Fool.com.\nDan Caplinger has no position in any stocks mentioned. The Motley Fool has no position in any of the stocks mentioned. Try any of our Foolish newsletter services free for 30 days . We Fools may not all hold the same opinions, but we all believe that considering a diverse range of insights makes us better investors. The Motley Fool has a disclosure policy .\nCopyright \u00a9 1995 - 2016 The Motley Fool, LLC. All rights reserved. The Motley Fool has a disclosure policy .\nThe views and opinions expressed herein are the views and opinions of the author and do not necessarily reflect those of Nasdaq, Inc.\nThe views and opinions expressed herein are the views and opinions of the author and do not necessarily reflect those of Nasdaq, Inc.",
+        "text": "5 Things Philip Morris International's Management Wants You to Know [SEP] Image source: Philip Morris International. The fourth-quarter results that Philip Morris International reported in early February once again highlighted the battle that the global tobacco giant is fighting to sustain its profit growth. Even though the strong dollar continues to hit earnings and revenue, Philip Morris has nevertheless looked for ways to continue to grow. In their quarterly conference call, CEO Andre Calantzopoulos and his management team talked about some of the most important aspects of Philip Morris International's current condition. Let's look more closely at some of what Calantzopoulos said. \"Our full-year 2015 results confirm that our business fundamentals are strong and that the incremental investments that we made throughout the year and in the fourth quarter in particular should further reinforce our momentum in 2016.\" Philip Morris didn't make every investor happy with its results, which included a 1% drop in cigarette shipment volumes and double-digit declines in net revenue and adjusted operating income. Nevertheless, Calantzopoulos highlighted the fact that those top- and bottom-line hits would have turned into solid growth without the strength of the U.S. dollar. Fundamentally, market share gains and moves to innovate on the marketing side of the business have resulted in better results. Once currency issues stop impeding the company's progress, Philip Morris looks poised for solid growth. \"Pricing was the key driver of our full-year 2015 financial performance.\" Success in managing to raise prices has been Philip Morris International's go-to strategy for years, and 2015 once again showed the payoff from that business model. Pricing increases added $2.1 billion to revenue last year. Calantzopoulos sees that trend continuing, and although the pricing gains included a one-time rise in Korea that won't repeat in 2016, he still believes that strong pricing-led contributions from all four of its major regions should add another 6% to revenue this year. \"During the year, we expanded the geographic presence of iQOS in our 2014 city launch markets.\" Philip Morris remains committed to reduced-risk products, and the company has extended its partnership with former parent Altria Group to collaborate on various reduced-risk product initiatives, granting Altria the right to commercialize Philip Morris products in the U.S. market where Altria operates. Internationally, the iQOS heat-not-burn technology has been the keystone of Philip Morris' strategy, and in the first two test markets the company entered, expansion in Japan has reached 60% of the adult smoker population and moves in Italy have gone beyond Milan to Rome and other major cities. Philip Morris has also launched in major Swiss cities as well as Moscow, Lisbon, and Bucharest. Overall, Philip Morris expects iQOS availability for 20 different markets by the end of this year, highlighting the priority of the iQOS program. \"I must say that I'm positively surprised by elasticities rather than the opposite. They come more on our side than I thought.\" Global economic worries have some investors concerned about Philip Morris' ability to keep sales from falling. Yet Calantzapoulos' comments show that he hasn't seen much damage to his business from poor economic conditions, and customers appear committed to sticking with Philip Morris regardless of any weakening in the economies in which the company operates. Given how Altria Group has benefited from lower gas prices in the U.S., it's surprising to see Philip Morris relatively unconcerned about any potential negative impact on disposable income globally. \"The impact of plain packaging on Australia down-trading is extremely difficult to estimate.\" Philip Morris has had to deal with several countries seeking to impose plain-packaging restrictions that prevent the company from using its own images on cigarette packs. Some analysts figure that looking at what's happening in Australia could be a guide for what might occur elsewhere, but Calantzopoulos noted that even at the lower-end of the cigarette market in Australia, margins are relatively high compared to how the low-end cigarette prices behave in other markets. In general, though, the CEO doesn't expect many smokers to switch to cheaper cigarettes even if plain packaging shows up in other jurisdictions. Philip Morris enters 2016 on a strong footing, and the company has high hopes to keep up its momentum throughout the year. If it keeps following the same successful business model, then Philip Morris has the ability to give shareholders solid returns this year and beyond. The next billion-dollar iSecret The world's biggest tech company forgot to show you something at its recent event, but a few Wall Street analysts and the Fool didn't miss a beat: There's a small company that's powering their brand-new gadgets and the coming revolution in technology. And we think its stock price has nearly unlimited room to run for early in-the-know investors! To be one of them, just click here . The article 5 Things Philip Morris International's Management Wants You to Know originally appeared on Fool.com. Dan Caplinger has no position in any stocks mentioned. The Motley Fool has no position in any of the stocks mentioned. Try any of our Foolish newsletter services free for 30 days . We Fools may not all hold the same opinions, but we all believe that considering a diverse range of insights makes us better investors. The Motley Fool has a disclosure policy . Copyright \u00a9 1995 - 2016 The Motley Fool, LLC. All rights reserved. The Motley Fool has a disclosure policy . The views and opinions expressed herein are the views and opinions of the author and do not necessarily reflect those of Nasdaq, Inc. The views and opinions expressed herein are the views and opinions of the author and do not necessarily reflect those of Nasdaq, Inc.",
+        "publisher": "",
+        "author": "",
+        "url": "https://www.nasdaq.com/articles/5-things-philip-morris-internationals-management-wants-you-know-2016-02-08",
+        "source_row_id": "fnspid_source_row:1797001.0",
+        "has_article_body": true,
+        "text_length": 5961
+      },
+      {
+        "event_group_id": "art_306b29d42f2bc1d379fb9c8c",
+        "article_id": "art_306b29d42f2bc1d379fb9c8c",
+        "article_datetime": "2018-01-10 00:00:00 UTC",
+        "date": "2018-01-10",
+        "stock_symbol": "AND",
+        "article_title": "Latin American Economies Face Political Crossroads In 2018",
+        "article_body": "",
+        "text": "Latin American Economies Face Political Crossroads In 2018",
+        "publisher": "Seeking Alpha",
+        "author": "",
+        "url": "https://seekingalpha.com/article/4136582-latin-american-economies-face-political-crossroads-2018?source=partner_benzinga",
+        "source_row_id": "fnspid_parquet_row:3416151",
+        "has_article_body": false,
+        "text_length": 58
+      },
+      {
+        "event_group_id": "art_9d96916ebdaebab96eff4505",
+        "article_id": "art_9d96916ebdaebab96eff4505",
+        "article_datetime": "2015-08-27 00:00:00 UTC",
+        "date": "2015-08-27",
+        "stock_symbol": "CYS",
+        "article_title": "CYS Investments Offers More Stability For A Reason",
+        "article_body": "",
+        "text": "CYS Investments Offers More Stability For A Reason",
+        "publisher": "Seeking Alpha",
+        "author": "",
+        "url": "http://seekingalpha.com/article/3470136-cys-investments-offers-more-stability-for-a-reason?source=partner_benzinga",
+        "source_row_id": "fnspid_parquet_row:3654468",
+        "has_article_body": false,
+        "text_length": 50
+      },
+      {
+        "event_group_id": "art_4ea2f480d2182a2d9caba1c6",
+        "article_id": "art_4ea2f480d2182a2d9caba1c6",
+        "article_datetime": "2019-10-09 00:00:00 UTC",
+        "date": "2019-10-09",
+        "stock_symbol": "X",
+        "article_title": "Stocks That Hit 52-Week Lows On Wednesday",
+        "article_body": "",
+        "text": "Stocks That Hit 52-Week Lows On Wednesday",
+        "publisher": "Lisa Levin",
+        "author": "",
+        "url": "https://www.benzinga.com/news/19/10/14569166/stocks-that-hit-52-week-lows-on-wednesday",
+        "source_row_id": "fnspid_parquet_row:3053361",
+        "has_article_body": false,
+        "text_length": 41
+      }
+    ],
+    "unresolved": {
+      "total_source_rows": 5971447,
+      "rows_with_ticker": 4549833,
+      "rows_without_ticker": 1421614,
+      "percentage_excluded": 23.8069,
+      "year_distribution": {
+        "2015": 947741,
+        "2016": 311401,
+        "2017": 58792,
+        "2018": 43951,
+        "2019": 59729
+      },
+      "top_publishers": [
+        {
+          "publisher": "[missing]",
+          "rows": 1165059
+        },
+        {
+          "publisher": "\u041f\u043e\u043b\u0438\u0442\u0438\u043a\u0430",
+          "rows": 33848
+        },
+        {
+          "publisher": "\u041e\u0431\u0449\u0435\u0441\u0442\u0432\u043e",
+          "rows": 27661
+        },
+        {
+          "publisher": "\u0423\u043a\u0440\u0430\u0438\u043d\u0430",
+          "rows": 17284
+        },
+        {
+          "publisher": "\u041f\u0440\u043e\u0438\u0441\u0448\u0435\u0441\u0442\u0432\u0438\u044f",
+          "rows": 15307
+        },
+        {
+          "publisher": "\u0424\u0443\u0442\u0431\u043e\u043b",
+          "rows": 12008
+        },
+        {
+          "publisher": "\u0413\u043e\u0441\u044d\u043a\u043e\u043d\u043e\u043c\u0438\u043a\u0430",
+          "rows": 11591
+        },
+        {
+          "publisher": "\u0421\u043b\u0435\u0434\u0441\u0442\u0432\u0438\u0435 \u0438 \u0441\u0443\u0434",
+          "rows": 8890
+        },
+        {
+          "publisher": "\u041a\u0438\u043d\u043e",
+          "rows": 8079
+        },
+        {
+          "publisher": "\u0418\u043d\u0442\u0435\u0440\u043d\u0435\u0442",
+          "rows": 7188
+        },
+        {
+          "publisher": "\u0411\u0438\u0437\u043d\u0435\u0441",
+          "rows": 5866
+        },
+        {
+          "publisher": "\u041c\u0443\u0437\u044b\u043a\u0430",
+          "rows": 5863
+        },
+        {
+          "publisher": "\u041d\u0430\u0443\u043a\u0430",
+          "rows": 5785
+        },
+        {
+          "publisher": "\u041b\u044e\u0434\u0438",
+          "rows": 5092
+        },
+        {
+          "publisher": "\u041a\u0432\u0430\u0440\u0442\u0438\u0440\u0430",
+          "rows": 4834
+        },
+        {
+          "publisher": "\u0422\u0412 \u0438 \u0440\u0430\u0434\u0438\u043e",
+          "rows": 3591
+        },
+        {
+          "publisher": "\u041a\u043e\u0441\u043c\u043e\u0441",
+          "rows": 3549
+        },
+        {
+          "publisher": "\u0421\u043e\u0431\u044b\u0442\u0438\u044f",
+          "rows": 3441
+        },
+        {
+          "publisher": "\u0414\u0435\u043b\u043e\u0432\u043e\u0439 \u043a\u043b\u0438\u043c\u0430\u0442",
+          "rows": 3250
+        },
+        {
+          "publisher": "\u042f\u0432\u043b\u0435\u043d\u0438\u044f",
+          "rows": 3216
+        },
+        {
+          "publisher": "\u041f\u0440\u0435\u0441\u0442\u0443\u043f\u043d\u043e\u0441\u0442\u044c",
+          "rows": 3113
+        },
+        {
+          "publisher": "\u0420\u0435\u0433\u0438\u043e\u043d\u044b",
+          "rows": 3091
+        },
+        {
+          "publisher": "\u0411\u043e\u043a\u0441 \u0438 \u041c\u041c\u0410",
+          "rows": 3090
+        },
+        {
+          "publisher": "Co\u0446\u0441\u0435\u0442\u0438",
+          "rows": 3064
+        },
+        {
+          "publisher": "\u041a\u0440\u0438\u043c\u0438\u043d\u0430\u043b",
+          "rows": 3050
+        }
+      ]
+    }
+  },
+  "validation": {
+    "file_exists": true,
+    "file_size_bytes": 6240483218,
+    "file_size_gib": 5.8119,
+    "parquet_opens": true,
+    "metadata_row_count": 4536118,
+    "readback_row_count": 4536118,
+    "column_count": 14,
+    "columns": [
+      "event_group_id",
+      "article_id",
+      "article_datetime",
+      "date",
+      "stock_symbol",
+      "article_title",
+      "article_body",
+      "text",
+      "publisher",
+      "author",
+      "url",
+      "source_row_id",
+      "has_article_body",
+      "text_length"
+    ],
+    "missing_columns": [],
+    "compressions": [
+      "ZSTD"
+    ],
+    "uses_zstd": true,
+    "min_date": "2015-01-01",
+    "max_date": "2023-12-31",
+    "outside_date_rows": 0,
+    "missing_stock_symbol": 0,
+    "missing_title": 0,
+    "missing_text": 0,
+    "text_rule_failures": 0,
+    "source_row_id_missing": 0,
+    "duplicate_article_id_stock_symbol_rows": 0,
+    "unique_article_ids": 2213555,
+    "unique_event_groups": 2213555,
+    "unique_stock_symbols": 8510,
+    "multi_ticker_article_groups": 684646,
+    "body_present_rows": 2268527,
+    "title_only_rows": 2267591
+  },
+  "after": {
+    "source_size_bytes": 4776261318,
+    "source_mtime_ns": 1786632257781288300,
+    "raw_size_bytes": 23232979597,
+    "raw_mtime_ns": 1786573066751983200,
+    "d_free_after_bytes": 19095093248,
+    "c_free_after_bytes": 9197498368,
+    "d_free_after_gib": 17.7837,
+    "c_free_after_gib": 8.5658
+  },
+  "source_parquet_unchanged": true,
+  "raw_csv_unchanged": true,
+  "large_temp_files": [],
+  "explicitly_not_done": [
+    "No FinBERT or ModernFinBERT installed",
+    "No sentiment analysis",
+    "No fine-tuning",
+    "No Sentence Transformers",
+    "No embeddings",
+    "No stock-price data",
+    "No database/API/dashboard work",
+    "No raw CSV deletion",
+    "No source Parquet modification"
+  ]
+}

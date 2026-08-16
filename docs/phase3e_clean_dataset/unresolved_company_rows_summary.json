@@ -1,0 +1,115 @@
+{
+  "total_source_rows": 5971447,
+  "rows_with_ticker": 4549833,
+  "rows_without_ticker": 1421614,
+  "percentage_excluded": 23.8069,
+  "year_distribution": {
+    "2015": 947741,
+    "2016": 311401,
+    "2017": 58792,
+    "2018": 43951,
+    "2019": 59729
+  },
+  "top_publishers": [
+    {
+      "publisher": "[missing]",
+      "rows": 1165059
+    },
+    {
+      "publisher": "\u041f\u043e\u043b\u0438\u0442\u0438\u043a\u0430",
+      "rows": 33848
+    },
+    {
+      "publisher": "\u041e\u0431\u0449\u0435\u0441\u0442\u0432\u043e",
+      "rows": 27661
+    },
+    {
+      "publisher": "\u0423\u043a\u0440\u0430\u0438\u043d\u0430",
+      "rows": 17284
+    },
+    {
+      "publisher": "\u041f\u0440\u043e\u0438\u0441\u0448\u0435\u0441\u0442\u0432\u0438\u044f",
+      "rows": 15307
+    },
+    {
+      "publisher": "\u0424\u0443\u0442\u0431\u043e\u043b",
+      "rows": 12008
+    },
+    {
+      "publisher": "\u0413\u043e\u0441\u044d\u043a\u043e\u043d\u043e\u043c\u0438\u043a\u0430",
+      "rows": 11591
+    },
+    {
+      "publisher": "\u0421\u043b\u0435\u0434\u0441\u0442\u0432\u0438\u0435 \u0438 \u0441\u0443\u0434",
+      "rows": 8890
+    },
+    {
+      "publisher": "\u041a\u0438\u043d\u043e",
+      "rows": 8079
+    },
+    {
+      "publisher": "\u0418\u043d\u0442\u0435\u0440\u043d\u0435\u0442",
+      "rows": 7188
+    },
+    {
+      "publisher": "\u0411\u0438\u0437\u043d\u0435\u0441",
+      "rows": 5866
+    },
+    {
+      "publisher": "\u041c\u0443\u0437\u044b\u043a\u0430",
+      "rows": 5863
+    },
+    {
+      "publisher": "\u041d\u0430\u0443\u043a\u0430",
+      "rows": 5785
+    },
+    {
+      "publisher": "\u041b\u044e\u0434\u0438",
+      "rows": 5092
+    },
+    {
+      "publisher": "\u041a\u0432\u0430\u0440\u0442\u0438\u0440\u0430",
+      "rows": 4834
+    },
+    {
+      "publisher": "\u0422\u0412 \u0438 \u0440\u0430\u0434\u0438\u043e",
+      "rows": 3591
+    },
+    {
+      "publisher": "\u041a\u043e\u0441\u043c\u043e\u0441",
+      "rows": 3549
+    },
+    {
+      "publisher": "\u0421\u043e\u0431\u044b\u0442\u0438\u044f",
+      "rows": 3441
+    },
+    {
+      "publisher": "\u0414\u0435\u043b\u043e\u0432\u043e\u0439 \u043a\u043b\u0438\u043c\u0430\u0442",
+      "rows": 3250
+    },
+    {
+      "publisher": "\u042f\u0432\u043b\u0435\u043d\u0438\u044f",
+      "rows": 3216
+    },
+    {
+      "publisher": "\u041f\u0440\u0435\u0441\u0442\u0443\u043f\u043d\u043e\u0441\u0442\u044c",
+      "rows": 3113
+    },
+    {
+      "publisher": "\u0420\u0435\u0433\u0438\u043e\u043d\u044b",
+      "rows": 3091
+    },
+    {
+      "publisher": "\u0411\u043e\u043a\u0441 \u0438 \u041c\u041c\u0410",
+      "rows": 3090
+    },
+    {
+      "publisher": "Co\u0446\u0441\u0435\u0442\u0438",
+      "rows": 3064
+    },
+    {
+      "publisher": "\u041a\u0440\u0438\u043c\u0438\u043d\u0430\u043b",
+      "rows": 3050
+    }
+  ]
+}

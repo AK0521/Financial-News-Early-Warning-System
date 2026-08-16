@@ -1,0 +1,384 @@
+{
+  "phase": "4",
+  "dataset_inspection": {
+    "duration_seconds": 664.48,
+    "metadata_rows": 4536118,
+    "row_groups": 91,
+    "columns": [
+      "event_group_id",
+      "article_id",
+      "article_datetime",
+      "date",
+      "stock_symbol",
+      "article_title",
+      "article_body",
+      "text",
+      "publisher",
+      "author",
+      "url",
+      "source_row_id",
+      "has_article_body",
+      "text_length"
+    ],
+    "schema": {
+      "event_group_id": "string",
+      "article_id": "string",
+      "article_datetime": "string",
+      "date": "string",
+      "stock_symbol": "string",
+      "article_title": "string",
+      "article_body": "string",
+      "text": "string",
+      "publisher": "string",
+      "author": "string",
+      "url": "string",
+      "source_row_id": "string",
+      "has_article_body": "bool",
+      "text_length": "int32"
+    },
+    "rows_scanned": 4536118,
+    "text_length": {
+      "count": 4536118,
+      "min": 2,
+      "mean": 2365.04,
+      "max": 342158,
+      "p25": 59,
+      "median": 255,
+      "p75": 3899,
+      "p90": 5830,
+      "p95": 7071,
+      "p99": 13287
+    },
+    "title_length": {
+      "count": 4536118,
+      "min": 2,
+      "mean": 63.33,
+      "max": 512,
+      "p25": 47,
+      "median": 59,
+      "p75": 73,
+      "p90": 92,
+      "p95": 105,
+      "p99": 179
+    },
+    "year_counts": {
+      "2015": 518573,
+      "2016": 505797,
+      "2017": 456332,
+      "2018": 653956,
+      "2019": 637008,
+      "2020": 350644,
+      "2021": 181209,
+      "2022": 279478,
+      "2023": 953121
+    },
+    "monthly_volume_top10": [
+      {
+        "month": "2023-12",
+        "rows": 386006
+      },
+      {
+        "month": "2023-11",
+        "rows": 93763
+      },
+      {
+        "month": "2023-10",
+        "rows": 88959
+      },
+      {
+        "month": "2023-08",
+        "rows": 85415
+      },
+      {
+        "month": "2023-09",
+        "rows": 78367
+      },
+      {
+        "month": "2018-08",
+        "rows": 65900
+      },
+      {
+        "month": "2018-10",
+        "rows": 65445
+      },
+      {
+        "month": "2019-10",
+        "rows": 62969
+      },
+      {
+        "month": "2019-11",
+        "rows": 61067
+      },
+      {
+        "month": "2018-11",
+        "rows": 60434
+      }
+    ],
+    "top_tickers": [
+      {
+        "ticker": "BABA",
+        "rows": 11546
+      },
+      {
+        "ticker": "NVDA",
+        "rows": 11191
+      },
+      {
+        "ticker": "INTC",
+        "rows": 11140
+      },
+      {
+        "ticker": "TSLA",
+        "rows": 10587
+      },
+      {
+        "ticker": "WFC",
+        "rows": 10483
+      },
+      {
+        "ticker": "BROGW",
+        "rows": 10456
+      },
+      {
+        "ticker": "GILD",
+        "rows": 10122
+      },
+      {
+        "ticker": "BPYPO",
+        "rows": 9979
+      },
+      {
+        "ticker": "GOOG",
+        "rows": 9930
+      },
+      {
+        "ticker": "DIS",
+        "rows": 9644
+      },
+      {
+        "ticker": "BHFAL",
+        "rows": 9614
+      },
+      {
+        "ticker": "T",
+        "rows": 9463
+      },
+      {
+        "ticker": "AAPL",
+        "rows": 9338
+      },
+      {
+        "ticker": "AMD",
+        "rows": 9139
+      },
+      {
+        "ticker": "PMAY",
+        "rows": 9056
+      },
+      {
+        "ticker": "ACGLO",
+        "rows": 9014
+      },
+      {
+        "ticker": "DNOV",
+        "rows": 8990
+      },
+      {
+        "ticker": "GSEE",
+        "rows": 8966
+      },
+      {
+        "ticker": "CLSN",
+        "rows": 8894
+      },
+      {
+        "ticker": "FDEV",
+        "rows": 8891
+      },
+      {
+        "ticker": "OCFCP",
+        "rows": 8832
+      },
+      {
+        "ticker": "PFFL",
+        "rows": 8822
+      },
+      {
+        "ticker": "MSFT",
+        "rows": 8737
+      },
+      {
+        "ticker": "GS",
+        "rows": 8730
+      },
+      {
+        "ticker": "HCRB",
+        "rows": 8722
+      }
+    ],
+    "body_counts": {
+      "title_plus_body": 2268527,
+      "title_only": 2267591
+    },
+    "body_present_pct": 50.0103,
+    "title_only_pct": 49.9897,
+    "unique_event_groups_estimated": 2196442,
+    "unique_article_ids_estimated": 2196442,
+    "multi_ticker_event_groups_exact_hash_count": 684646,
+    "sample_rows": 12000,
+    "sample_path": "D:\\Projects\\financial-news-risk-monitor\\docs\\phase4_nlp_benchmark\\phase4_benchmark_sample.parquet",
+    "sample_size_bytes": 12650816
+  },
+  "model_info": {
+    "model_id": "ProsusAI/finbert",
+    "sha": "4556d13015211d73dccd3fdd39d39232506f3e43",
+    "pipeline_tag": "text-classification",
+    "tags": [
+      "arxiv:1908.10063",
+      "bert",
+      "deploy:azure",
+      "en",
+      "endpoints_compatible",
+      "financial-sentiment-analysis",
+      "jax",
+      "pytorch",
+      "region:us",
+      "sentiment-analysis",
+      "text-classification",
+      "tf",
+      "transformers"
+    ],
+    "library_name": "transformers",
+    "total_file_size_bytes": 1314368854,
+    "total_file_size_mb": 1253.48,
+    "largest_files": [
+      {
+        "name": "tf_model.h5",
+        "size_bytes": 438196200
+      },
+      {
+        "name": "pytorch_model.bin",
+        "size_bytes": 437992753
+      },
+      {
+        "name": "flax_model.msgpack",
+        "size_bytes": 437945404
+      },
+      {
+        "name": "vocab.txt",
+        "size_bytes": 231508
+      },
+      {
+        "name": "README.md",
+        "size_bytes": 1476
+      },
+      {
+        "name": "config.json",
+        "size_bytes": 758
+      },
+      {
+        "name": ".gitattributes",
+        "size_bytes": 391
+      },
+      {
+        "name": "tokenizer_config.json",
+        "size_bytes": 252
+      }
+    ]
+  },
+  "lexicon_baseline": {
+    "rows": 12000,
+    "duration_seconds": 19.2327,
+    "rows_per_second": 623.94,
+    "label_counts": {
+      "neutral": 4972,
+      "positive": 6031,
+      "negative": 997
+    },
+    "mean_score": 3.3901,
+    "notes": "Fast transparent keyword baseline; not a production sentiment model."
+  },
+  "finbert_benchmark": {
+    "model_id": "ProsusAI/finbert",
+    "rows": 1024,
+    "device": "cpu",
+    "torch_version": "2.13.0+cpu",
+    "torch_cuda_available": false,
+    "torch_cuda_version": null,
+    "batch_size": 8,
+    "max_length": 128,
+    "model_load_seconds": 56.136,
+    "preprocessing_seconds": 10.218,
+    "inference_seconds": 1025.78,
+    "total_scored_seconds": 1036.452,
+    "rows_per_second": 0.988,
+    "estimated_100k_seconds": 101216.02,
+    "estimated_1m_seconds": 1012160.17,
+    "estimated_all_seconds": 4591277.98,
+    "estimated_all_hours": 1275.35,
+    "label_counts": {
+      "negative": 297,
+      "positive": 372,
+      "neutral": 355
+    },
+    "mean_confidence": 0.8375,
+    "process_rss_mb_after_load": 540.91,
+    "gpu_before": {
+      "available": true,
+      "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "memory_total_mib": 6144,
+      "memory_used_mib": 0,
+      "utilization_pct": 0
+    },
+    "gpu_after": {
+      "available": true,
+      "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "memory_total_mib": 6144,
+      "memory_used_mib": 106,
+      "utilization_pct": 0
+    }
+  },
+  "sentiment_output_size_estimate": {
+    "assumed_bytes_per_row_parquet": 90,
+    "estimated_rows": 4536118,
+    "estimated_parquet_bytes": 408250620,
+    "estimated_parquet_mb": 389.34,
+    "note": "Order-of-magnitude estimate for compact Parquet sentiment outputs; actual size should be measured on a pilot."
+  },
+  "disk": {
+    "before": {
+      "c_free_gib": 11.1447,
+      "d_free_gib": 16.8199
+    },
+    "after": {
+      "c_free_gib": 11.1492,
+      "d_free_gib": 16.4118
+    }
+  },
+  "environment": {
+    "python_executable": "D:\\Projects\\financial-news-risk-monitor\\.venv\\Scripts\\python.exe",
+    "torch_version": "2.13.0+cpu",
+    "torch_cuda_available": false,
+    "cache_paths": {
+      "hf_home": "D:\\Projects\\financial-news-risk-monitor\\cache\\huggingface",
+      "hf_hub_cache": "D:\\Projects\\financial-news-risk-monitor\\cache\\huggingface\\hub",
+      "hf_xet_cache": "D:\\Projects\\financial-news-risk-monitor\\cache\\huggingface\\xet",
+      "transformers_cache": "D:\\Projects\\financial-news-risk-monitor\\cache\\huggingface\\transformers",
+      "torch_home": "D:\\Projects\\financial-news-risk-monitor\\cache\\torch",
+      "temp": "D:\\Projects\\financial-news-risk-monitor\\cache\\tmp"
+    },
+    "cache_audit_after_run": {
+      "project_huggingface_cache_bytes": 438204511,
+      "c_user_huggingface_cache_bytes_left_untouched": 438204511
+    },
+    "device_recommendation": "CPU-only benchmark completed; install CUDA-enabled Torch separately before GPU full-run inference."
+  },
+  "explicitly_not_done": [
+    "No full-dataset NLP inference",
+    "No sentiment output dataset for all rows",
+    "No Sentence Transformers",
+    "No fine-tuning",
+    "No stock-price data",
+    "No database/API/dashboard"
+  ]
+}

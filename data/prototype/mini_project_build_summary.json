@@ -1,0 +1,59 @@
+{
+  "prototype_validation": {
+    "row_count": 25000,
+    "missing_ticker": 0,
+    "missing_title": 0,
+    "missing_text": 0,
+    "date_min": "2015-01-01",
+    "date_max": "2023-12-16",
+    "duplicate_article_id_stock_symbol": 0,
+    "unique_tickers": 4669
+  },
+  "prototype_source_rows": 25000,
+  "scored_rows": 1000,
+  "embedded_rows": 500,
+  "finbert_model": "ProsusAI/finbert",
+  "minilm_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "finbert_benchmark": {
+    "rows": 1000,
+    "model_load_seconds": 11.1496,
+    "inference_seconds": 396.2566,
+    "rows_per_second": 2.5236,
+    "device": "cpu",
+    "batch_size": 16,
+    "max_length": 64
+  },
+  "embedding_benchmark": {
+    "rows": 500,
+    "model_load_seconds": 5.0338,
+    "encode_seconds": 2.1434,
+    "rows_per_second": 233.2768,
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "dimensions": 384
+  },
+  "risk_weights": {
+    "negative_probability": 0.35,
+    "negative_news_ratio": 0.25,
+    "sentiment_volatility": 0.2,
+    "abnormal_volume": 0.15,
+    "semantic_concentration": 0.05
+  },
+  "artifacts": {
+    "scored_articles_parquet": "D:\\Projects\\financial-news-risk-monitor\\data\\prototype\\news_scored.parquet",
+    "embedding_index_parquet": "D:\\Projects\\financial-news-risk-monitor\\data\\prototype\\embedding_index.parquet",
+    "embedding_matrix_npy": "D:\\Projects\\financial-news-risk-monitor\\data\\prototype\\article_embeddings.npy",
+    "sqlite_db": "D:\\Projects\\financial-news-risk-monitor\\data\\prototype\\financial_news_risk_monitor.sqlite",
+    "postgres_schema": "D:\\Projects\\financial-news-risk-monitor\\src\\db\\postgres_schema.sql"
+  },
+  "database_status": "SQLite fallback implemented and populated; PostgreSQL schema generated because local PostgreSQL was unavailable.",
+  "redis_status": "Redis unavailable locally; API uses LocalTTLCache fallback behind the same cache interface.",
+  "duration_seconds": 421.36,
+  "disk_before": {
+    "c_free_gib": 35.5101,
+    "d_free_gib": 47.6155
+  },
+  "disk_after": {
+    "c_free_gib": 35.5237,
+    "d_free_gib": 47.6128
+  }
+}

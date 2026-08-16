@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+cache/
+logs/*.log
+.env
+data/raw/*.csv
+data/raw/*.part
+data/raw/Stock_news/
+data/processed/*.parquet
+data/processed/*.tmp

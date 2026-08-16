@@ -1,0 +1,1132 @@
+{
+  "phase": "3C",
+  "inputs": {
+    "parquet_path": "D:\\Projects\\financial-news-risk-monitor\\data\\processed\\fnspid_news_2015_2023.parquet",
+    "raw_path": "D:\\Projects\\financial-news-risk-monitor\\data\\raw\\nasdaq_exteral_data.csv"
+  },
+  "files_before": {
+    "raw_exists": true,
+    "raw_size_bytes": 23232979597,
+    "raw_mtime_ns": 1786573066751983200,
+    "parquet_exists": true,
+    "parquet_size_bytes": 4776261318,
+    "parquet_mtime_ns": 1786632257781288300,
+    "c_free_gib": 0.09,
+    "d_free_gib": 23.6
+  },
+  "files_after": {
+    "raw_exists": true,
+    "raw_size_bytes": 23232979597,
+    "raw_mtime_ns": 1786573066751983200,
+    "parquet_exists": true,
+    "parquet_size_bytes": 4776261318,
+    "parquet_mtime_ns": 1786632257781288300,
+    "c_free_gib": 0.14,
+    "d_free_gib": 23.6
+  },
+  "dataset": {
+    "rows": 5971447,
+    "columns": 12,
+    "column_names": [
+      "Unnamed: 0",
+      "Date",
+      "Article_title",
+      "Stock_symbol",
+      "Url",
+      "Publisher",
+      "Author",
+      "Article",
+      "Lsa_summary",
+      "Luhn_summary",
+      "Textrank_summary",
+      "Lexrank_summary"
+    ],
+    "data_types": {
+      "Unnamed: 0": "string",
+      "Date": "string",
+      "Article_title": "string",
+      "Stock_symbol": "string",
+      "Url": "string",
+      "Publisher": "string",
+      "Author": "string",
+      "Article": "string",
+      "Lsa_summary": "string",
+      "Luhn_summary": "string",
+      "Textrank_summary": "string",
+      "Lexrank_summary": "string"
+    },
+    "min_date": "2015-01-01",
+    "max_date": "2023-12-31"
+  },
+  "missing_stats": {
+    "Unnamed: 0": {
+      "non_empty": 2271732,
+      "missing_or_empty": 3699715,
+      "missing_pct": 61.9568,
+      "unique_estimate": 2278094
+    },
+    "Date": {
+      "non_empty": 5971447,
+      "missing_or_empty": 0,
+      "missing_pct": 0.0,
+      "unique_estimate": 476299
+    },
+    "Article_title": {
+      "non_empty": 5971447,
+      "missing_or_empty": 0,
+      "missing_pct": 0.0,
+      "unique_estimate": 3145104
+    },
+    "Stock_symbol": {
+      "non_empty": 4549833,
+      "missing_or_empty": 1421614,
+      "missing_pct": 23.8069,
+      "unique_estimate": 8509
+    },
+    "Url": {
+      "non_empty": 5971447,
+      "missing_or_empty": 0,
+      "missing_pct": 0.0,
+      "unique_estimate": 3666584
+    },
+    "Publisher": {
+      "non_empty": 2534656,
+      "missing_or_empty": 3436791,
+      "missing_pct": 57.5537,
+      "unique_estimate": 553
+    },
+    "Author": {
+      "non_empty": 208509,
+      "missing_or_empty": 5762938,
+      "missing_pct": 96.5082,
+      "unique_estimate": 21
+    },
+    "Article": {
+      "non_empty": 2542070,
+      "missing_or_empty": 3429377,
+      "missing_pct": 57.4296,
+      "unique_estimate": 1333888
+    },
+    "Lsa_summary": {
+      "non_empty": 2271724,
+      "missing_or_empty": 3699723,
+      "missing_pct": 61.9569,
+      "unique_estimate": 1508497
+    },
+    "Luhn_summary": {
+      "non_empty": 2271725,
+      "missing_or_empty": 3699722,
+      "missing_pct": 61.9569,
+      "unique_estimate": 1511712
+    },
+    "Textrank_summary": {
+      "non_empty": 2271725,
+      "missing_or_empty": 3699722,
+      "missing_pct": 61.9569,
+      "unique_estimate": 1522804
+    },
+    "Lexrank_summary": {
+      "non_empty": 2271725,
+      "missing_or_empty": 3699722,
+      "missing_pct": 61.9569,
+      "unique_estimate": 1511163
+    }
+  },
+  "article_text": {
+    "title_present": 5971447,
+    "body_present": 2542070,
+    "title_only": 3429377,
+    "body_only": 0,
+    "both_title_body": 2542070,
+    "neither_title_body": 0,
+    "title_length": {
+      "count": 5971447,
+      "min": 1,
+      "mean": 64.48,
+      "max": 512,
+      "quantile_note": "Quantiles are estimated from a reservoir sample.",
+      "p25": 49,
+      "median": 60,
+      "p75": 74,
+      "p90": 93,
+      "p95": 109
+    },
+    "article_body_length": {
+      "count": 2542070,
+      "min": 1,
+      "mean": 4251.68,
+      "max": 342927,
+      "quantile_note": "Quantiles are estimated from a reservoir sample.",
+      "p25": 1866,
+      "median": 3411,
+      "p75": 5166,
+      "p90": 6805,
+      "p95": 8447
+    },
+    "title_present_pct": 100.0,
+    "body_present_pct": 42.5704,
+    "title_only_pct": 57.4296,
+    "both_title_body_pct": 42.5704,
+    "neither_title_body_pct": 0.0
+  },
+  "ticker": {
+    "rows_with_ticker": 4549833,
+    "rows_without_ticker": 1421614,
+    "unique_tickers": 8510,
+    "top_tickers": [
+      {
+        "value": "BABA",
+        "count": 11546
+      },
+      {
+        "value": "NVDA",
+        "count": 11191
+      },
+      {
+        "value": "INTC",
+        "count": 11157
+      },
+      {
+        "value": "TSLA",
+        "count": 10587
+      },
+      {
+        "value": "WFC",
+        "count": 10483
+      },
+      {
+        "value": "BROGW",
+        "count": 10456
+      },
+      {
+        "value": "GILD",
+        "count": 10136
+      },
+      {
+        "value": "BPYPO",
+        "count": 9979
+      },
+      {
+        "value": "GOOG",
+        "count": 9930
+      },
+      {
+        "value": "DIS",
+        "count": 9654
+      },
+      {
+        "value": "BHFAL",
+        "count": 9614
+      },
+      {
+        "value": "T",
+        "count": 9463
+      },
+      {
+        "value": "AAPL",
+        "count": 9338
+      },
+      {
+        "value": "AMD",
+        "count": 9139
+      },
+      {
+        "value": "PMAY",
+        "count": 9108
+      },
+      {
+        "value": "ACGLO",
+        "count": 9014
+      },
+      {
+        "value": "DNOV",
+        "count": 8990
+      },
+      {
+        "value": "GSEE",
+        "count": 8966
+      },
+      {
+        "value": "CLSN",
+        "count": 8895
+      },
+      {
+        "value": "FDEV",
+        "count": 8891
+      },
+      {
+        "value": "OCFCP",
+        "count": 8832
+      },
+      {
+        "value": "PFFL",
+        "count": 8822
+      },
+      {
+        "value": "BRK",
+        "count": 8769
+      },
+      {
+        "value": "MSFT",
+        "count": 8737
+      },
+      {
+        "value": "GS",
+        "count": 8730
+      },
+      {
+        "value": "HCRB",
+        "count": 8722
+      },
+      {
+        "value": "FFEB",
+        "count": 8718
+      },
+      {
+        "value": "UEVM",
+        "count": 8715
+      },
+      {
+        "value": "BSMR",
+        "count": 8708
+      },
+      {
+        "value": "UCIB",
+        "count": 8699
+      },
+      {
+        "value": "WLDR",
+        "count": 8698
+      },
+      {
+        "value": "KJUL",
+        "count": 8693
+      },
+      {
+        "value": "CVX",
+        "count": 8688
+      },
+      {
+        "value": "WMT",
+        "count": 8686
+      },
+      {
+        "value": "GDMA",
+        "count": 8680
+      },
+      {
+        "value": "WTRE",
+        "count": 8680
+      },
+      {
+        "value": "ARTLW",
+        "count": 8677
+      },
+      {
+        "value": "FSMB",
+        "count": 8662
+      },
+      {
+        "value": "CGRO",
+        "count": 8640
+      },
+      {
+        "value": "HVT-A",
+        "count": 8630
+      },
+      {
+        "value": "UFEB",
+        "count": 8603
+      },
+      {
+        "value": "UOCT",
+        "count": 8591
+      },
+      {
+        "value": "GTN-A",
+        "count": 8583
+      },
+      {
+        "value": "ESGRO",
+        "count": 8575
+      },
+      {
+        "value": "WINC",
+        "count": 8555
+      },
+      {
+        "value": "BH-A",
+        "count": 8541
+      },
+      {
+        "value": "AGM-A",
+        "count": 8507
+      },
+      {
+        "value": "GRP-U",
+        "count": 8466
+      },
+      {
+        "value": "MRK",
+        "count": 8465
+      },
+      {
+        "value": "AFGD",
+        "count": 8399
+      }
+    ],
+    "malformed_ticker_rows": 0,
+    "malformed_tickers": [],
+    "unusual_ticker_rows": 98365,
+    "unusual_tickers": [
+      {
+        "value": "HVT-A",
+        "count": 8630
+      },
+      {
+        "value": "GTN-A",
+        "count": 8583
+      },
+      {
+        "value": "BH-A",
+        "count": 8541
+      },
+      {
+        "value": "AGM-A",
+        "count": 8507
+      },
+      {
+        "value": "GRP-U",
+        "count": 8466
+      },
+      {
+        "value": "CRD-A",
+        "count": 8208
+      },
+      {
+        "value": "AKO-A",
+        "count": 8191
+      },
+      {
+        "value": "WSO-B",
+        "count": 8054
+      },
+      {
+        "value": "PBR-A",
+        "count": 7693
+      },
+      {
+        "value": "CIG-C",
+        "count": 6919
+      },
+      {
+        "value": "AKO-B",
+        "count": 6815
+      },
+      {
+        "value": "EBR-B",
+        "count": 4661
+      },
+      {
+        "value": "MOG-B",
+        "count": 2415
+      },
+      {
+        "value": "RDS.A",
+        "count": 1250
+      },
+      {
+        "value": "BF.B",
+        "count": 529
+      },
+      {
+        "value": "BRK.B",
+        "count": 166
+      },
+      {
+        "value": "BRK.A",
+        "count": 156
+      },
+      {
+        "value": "MOG.A",
+        "count": 124
+      },
+      {
+        "value": "PBR.A",
+        "count": 102
+      },
+      {
+        "value": "JW.A",
+        "count": 54
+      },
+      {
+        "value": "AKO.B",
+        "count": 37
+      },
+      {
+        "value": "GEF.B",
+        "count": 28
+      },
+      {
+        "value": "FCE.A",
+        "count": 23
+      },
+      {
+        "value": "JW.B",
+        "count": 19
+      },
+      {
+        "value": "BF.A",
+        "count": 17
+      },
+      {
+        "value": "CRD.A",
+        "count": 16
+      },
+      {
+        "value": "CBS.A",
+        "count": 13
+      },
+      {
+        "value": "LEN.B",
+        "count": 12
+      },
+      {
+        "value": "MOG.B",
+        "count": 12
+      },
+      {
+        "value": "EBR.B",
+        "count": 11
+      }
+    ],
+    "rows_with_ticker_pct": 76.1931,
+    "rows_without_ticker_pct": 23.8069
+  },
+  "duplicates": {
+    "duplicate_method_note": "High-cardinality row, URL, title, body, and pair duplicate counts are HyperLogLog estimates to keep memory bounded. URL/title multi-ticker group counts use exact first-seen hash maps.",
+    "hll_relative_standard_error_pct": 0.4062,
+    "exact_full_duplicate_rows": 9583,
+    "unique_full_rows": 5961864,
+    "url_rows": 5971447,
+    "unique_urls": 3634800,
+    "duplicate_url_rows": 2336647,
+    "url_rows_with_ticker": 4549833,
+    "url_rows_without_ticker": 1421614,
+    "unique_urls_with_ticker": 2213555,
+    "unique_urls_one_ticker": 1528909,
+    "unique_urls_multi_ticker": 684646,
+    "unique_url_ticker_pairs": 4542347,
+    "same_url_same_ticker_duplicate_rows": 7486,
+    "title_rows": 5971447,
+    "unique_titles": 3156072,
+    "duplicate_title_rows": 2815375,
+    "unique_titles_with_ticker": 1934546,
+    "unique_titles_one_ticker": 1328643,
+    "unique_titles_multi_ticker": 605903,
+    "unique_title_ticker_pairs": 4183528,
+    "same_title_same_ticker_duplicate_rows": 366305,
+    "body_rows": 2542070,
+    "unique_bodies": 1319719,
+    "duplicate_body_rows": 1222351,
+    "exact_full_duplicate_pct": 0.1605,
+    "duplicate_url_pct_of_url_rows": 39.1303,
+    "duplicate_title_pct_of_title_rows": 47.1473,
+    "duplicate_body_pct_of_body_rows": 48.0849
+  },
+  "publishers": {
+    "unique_publishers_estimated": 553,
+    "top_publishers": [
+      {
+        "value": "Seeking Alpha",
+        "count": 893690
+      },
+      {
+        "value": "Zacks",
+        "count": 279025
+      },
+      {
+        "value": "GuruFocus",
+        "count": 171485
+      },
+      {
+        "value": "Lisa Levin",
+        "count": 158809
+      },
+      {
+        "value": "Benzinga Newsdesk",
+        "count": 150484
+      },
+      {
+        "value": "Paul Quintaro",
+        "count": 135655
+      },
+      {
+        "value": "Investor's Business Daily",
+        "count": 85441
+      },
+      {
+        "value": "Charles Gross",
+        "count": 52912
+      },
+      {
+        "value": "Hal Lindon",
+        "count": 37563
+      },
+      {
+        "value": "\u041f\u043e\u043b\u0438\u0442\u0438\u043a\u0430",
+        "count": 33848
+      },
+      {
+        "value": "Eddie Staley",
+        "count": 31884
+      },
+      {
+        "value": "Monica Gerson",
+        "count": 31023
+      },
+      {
+        "value": "\u041e\u0431\u0449\u0435\u0441\u0442\u0432\u043e",
+        "count": 27661
+      },
+      {
+        "value": "TalkMarkets",
+        "count": 27209
+      },
+      {
+        "value": "Vick Meyer",
+        "count": 24826
+      },
+      {
+        "value": "Benzinga_Newsdesk",
+        "count": 19410
+      },
+      {
+        "value": "\u0423\u043a\u0440\u0430\u0438\u043d\u0430",
+        "count": 17284
+      },
+      {
+        "value": "Shanthi Rexaline",
+        "count": 16640
+      },
+      {
+        "value": "\u041f\u0440\u043e\u0438\u0441\u0448\u0435\u0441\u0442\u0432\u0438\u044f",
+        "count": 15307
+      },
+      {
+        "value": "Jayson Derrick",
+        "count": 13445
+      },
+      {
+        "value": "Wayne Duggan",
+        "count": 12684
+      },
+      {
+        "value": "\u0424\u0443\u0442\u0431\u043e\u043b",
+        "count": 12008
+      },
+      {
+        "value": "\u0413\u043e\u0441\u044d\u043a\u043e\u043d\u043e\u043c\u0438\u043a\u0430",
+        "count": 11591
+      },
+      {
+        "value": "Vetr",
+        "count": 10866
+      },
+      {
+        "value": "\u0421\u043b\u0435\u0434\u0441\u0442\u0432\u0438\u0435 \u0438 \u0441\u0443\u0434",
+        "count": 8890
+      }
+    ]
+  },
+  "authors": {
+    "unique_authors_estimated": 21,
+    "top_authors": [
+      {
+        "value": "\u0420\u043e\u0441\u0441\u0438\u044f",
+        "count": 32438
+      },
+      {
+        "value": "\u041c\u0438\u0440",
+        "count": 30401
+      },
+      {
+        "value": "\u0421\u043f\u043e\u0440\u0442",
+        "count": 20667
+      },
+      {
+        "value": "\u0421\u0438\u043b\u043e\u0432\u044b\u0435 \u0441\u0442\u0440\u0443\u043a\u0442\u0443\u0440\u044b",
+        "count": 16505
+      },
+      {
+        "value": "\u0411\u044b\u0432\u0448\u0438\u0439 \u0421\u0421\u0421\u0420",
+        "count": 16101
+      },
+      {
+        "value": "\u042d\u043a\u043e\u043d\u043e\u043c\u0438\u043a\u0430",
+        "count": 14767
+      },
+      {
+        "value": "\u041a\u0443\u043b\u044c\u0442\u0443\u0440\u0430",
+        "count": 13222
+      },
+      {
+        "value": "\u0418\u043d\u0442\u0435\u0440\u043d\u0435\u0442 \u0438 \u0421\u041c\u0418",
+        "count": 12938
+      },
+      {
+        "value": "\u041d\u0430\u0443\u043a\u0430 \u0438 \u0442\u0435\u0445\u043d\u0438\u043a\u0430",
+        "count": 12246
+      },
+      {
+        "value": "\u0418\u0437 \u0436\u0438\u0437\u043d\u0438",
+        "count": 8673
+      },
+      {
+        "value": "\u0426\u0435\u043d\u043d\u043e\u0441\u0442\u0438",
+        "count": 7763
+      },
+      {
+        "value": "\u0411\u0438\u0437\u043d\u0435\u0441",
+        "count": 7254
+      },
+      {
+        "value": "\u0414\u043e\u043c",
+        "count": 6730
+      },
+      {
+        "value": "\u041f\u0443\u0442\u0435\u0448\u0435\u0441\u0442\u0432\u0438\u044f",
+        "count": 6407
+      },
+      {
+        "value": "69-\u044f \u043f\u0430\u0440\u0430\u043b\u043b\u0435\u043b\u044c",
+        "count": 1268
+      },
+      {
+        "value": "\u041a\u0440\u044b\u043c",
+        "count": 666
+      },
+      {
+        "value": "\u041a\u0443\u043b\u044c\u0442\u043f\u0440\u043e\u0441\u0432\u0435\u0442",
+        "count": 340
+      },
+      {
+        "value": "\u041b\u0435\u0433\u043f\u0440\u043e\u043c",
+        "count": 113
+      },
+      {
+        "value": "\u0411\u0438\u0431\u043b\u0438\u043e\u0442\u0435\u043a\u0430",
+        "count": 6
+      },
+      {
+        "value": "\u041e\u0440\u0443\u0436\u0438\u0435",
+        "count": 3
+      },
+      {
+        "value": "\u041c\u0435\u0434\u041d\u043e\u0432\u043e\u0441\u0442\u0438",
+        "count": 1
+      }
+    ]
+  },
+  "date_distribution": {
+    "year_counts": {
+      "2015": 1471301,
+      "2016": 817956,
+      "2017": 515523,
+      "2018": 698590,
+      "2019": 700151,
+      "2020": 351832,
+      "2021": 181623,
+      "2022": 280354,
+      "2023": 954117
+    },
+    "month_counts": {
+      "2015-01": 120267,
+      "2015-02": 126415,
+      "2015-03": 129050,
+      "2015-04": 131244,
+      "2015-05": 136269,
+      "2015-06": 120774,
+      "2015-07": 132929,
+      "2015-08": 117765,
+      "2015-09": 115763,
+      "2015-10": 128404,
+      "2015-11": 110210,
+      "2015-12": 102211,
+      "2016-01": 70082,
+      "2016-02": 79402,
+      "2016-03": 73562,
+      "2016-04": 79628,
+      "2016-05": 81553,
+      "2016-06": 81167,
+      "2016-07": 84661,
+      "2016-08": 75398,
+      "2016-09": 43365,
+      "2016-10": 48440,
+      "2016-11": 55508,
+      "2016-12": 45190,
+      "2017-01": 53983,
+      "2017-02": 55308,
+      "2017-03": 48816,
+      "2017-04": 31360,
+      "2017-05": 36463,
+      "2017-06": 37554,
+      "2017-07": 37744,
+      "2017-08": 42783,
+      "2017-09": 33113,
+      "2017-10": 42169,
+      "2017-11": 49408,
+      "2017-12": 46822,
+      "2018-01": 56737,
+      "2018-02": 57684,
+      "2018-03": 51402,
+      "2018-04": 54614,
+      "2018-05": 63595,
+      "2018-06": 48906,
+      "2018-07": 59748,
+      "2018-08": 69702,
+      "2018-09": 51302,
+      "2018-10": 69589,
+      "2018-11": 64396,
+      "2018-12": 50915,
+      "2019-01": 59028,
+      "2019-02": 61452,
+      "2019-03": 54261,
+      "2019-04": 56897,
+      "2019-05": 60577,
+      "2019-06": 47135,
+      "2019-07": 60881,
+      "2019-08": 65683,
+      "2019-09": 52601,
+      "2019-10": 69517,
+      "2019-11": 67203,
+      "2019-12": 44916,
+      "2020-01": 39876,
+      "2020-02": 53734,
+      "2020-03": 52042,
+      "2020-04": 55295,
+      "2020-05": 51037,
+      "2020-06": 21003,
+      "2020-07": 14091,
+      "2020-08": 13710,
+      "2020-09": 11023,
+      "2020-10": 12250,
+      "2020-11": 13783,
+      "2020-12": 13988,
+      "2021-01": 13562,
+      "2021-02": 14979,
+      "2021-03": 14830,
+      "2021-04": 14889,
+      "2021-05": 14818,
+      "2021-06": 14427,
+      "2021-07": 14755,
+      "2021-08": 16208,
+      "2021-09": 15389,
+      "2021-10": 15572,
+      "2021-11": 16140,
+      "2021-12": 16054,
+      "2022-01": 21750,
+      "2022-02": 24508,
+      "2022-03": 23924,
+      "2022-04": 22875,
+      "2022-05": 25373,
+      "2022-06": 22858,
+      "2022-07": 24103,
+      "2022-08": 26737,
+      "2022-09": 22573,
+      "2022-10": 23640,
+      "2022-11": 22330,
+      "2022-12": 19683,
+      "2023-01": 23476,
+      "2023-02": 27125,
+      "2023-03": 27595,
+      "2023-04": 29813,
+      "2023-05": 34523,
+      "2023-06": 28415,
+      "2023-07": 50298,
+      "2023-08": 85494,
+      "2023-09": 78438,
+      "2023-10": 89036,
+      "2023-11": 93832,
+      "2023-12": 386072
+    }
+  },
+  "exploratory_missing_ticker_matching": {
+    "known_ticker_reference_count": 8475,
+    "missing_ticker_rows": 1421614,
+    "ticker_like_title_rows": 548588,
+    "ticker_like_body_rows": 54195,
+    "title_known_ticker_rows": 131459,
+    "body_known_ticker_rows": 17057,
+    "any_known_ticker_rows": 147900,
+    "explicit_ticker_rows": 4263,
+    "company_suffix_rows": 106279,
+    "top_known_ticker_hits": [
+      {
+        "value": "FRN",
+        "count": 8812
+      },
+      {
+        "value": "MSCI",
+        "count": 8801
+      },
+      {
+        "value": "TV",
+        "count": 4173
+      },
+      {
+        "value": "PM",
+        "count": 4173
+      },
+      {
+        "value": "TRN",
+        "count": 3764
+      },
+      {
+        "value": "AG",
+        "count": 3340
+      },
+      {
+        "value": "BBC",
+        "count": 2526
+      },
+      {
+        "value": "TM",
+        "count": 2485
+      },
+      {
+        "value": "IT",
+        "count": 2281
+      },
+      {
+        "value": "ASA",
+        "count": 1816
+      },
+      {
+        "value": "AA",
+        "count": 1701
+      },
+      {
+        "value": "CAS",
+        "count": 1414
+      },
+      {
+        "value": "AB",
+        "count": 1379
+      },
+      {
+        "value": "SE",
+        "count": 1332
+      },
+      {
+        "value": "III",
+        "count": 1328
+      },
+      {
+        "value": "RT",
+        "count": 1326
+      },
+      {
+        "value": "SA",
+        "count": 1301
+      },
+      {
+        "value": "BG",
+        "count": 1277
+      },
+      {
+        "value": "GE",
+        "count": 1251
+      },
+      {
+        "value": "AT",
+        "count": 1208
+      },
+      {
+        "value": "GM",
+        "count": 1205
+      },
+      {
+        "value": "ABC",
+        "count": 1129
+      },
+      {
+        "value": "LNG",
+        "count": 1076
+      },
+      {
+        "value": "HK",
+        "count": 1075
+      },
+      {
+        "value": "UBS",
+        "count": 1074
+      }
+    ],
+    "top_title_text": [
+      {
+        "hash": "2619891107738665876",
+        "title": "Midday Gainers / Losers"
+      },
+      {
+        "hash": "11793709944957910704",
+        "title": "Notable earnings before Thursday's open"
+      },
+      {
+        "hash": "14018650998974472562",
+        "title": "Notable earnings after Wednesday's close"
+      },
+      {
+        "hash": "8786484873229691503",
+        "title": "Stocks That Hit 52-Week Lows On Thursday"
+      },
+      {
+        "hash": "6661803653712174848",
+        "title": "Notable earnings after Tuesday's close"
+      },
+      {
+        "hash": "11644043637051270476",
+        "title": "REG-Citibank FRN Variable Rate Fix"
+      },
+      {
+        "hash": "8543007385039446292",
+        "title": "Notable earnings after Thursday's close"
+      },
+      {
+        "hash": "1831113383300267943",
+        "title": "Notable earnings before Tuesday's open"
+      },
+      {
+        "hash": "8228979282459264670",
+        "title": "Benzinga's Top Downgrades"
+      },
+      {
+        "hash": "5266369136016952099",
+        "title": "Benzinga's Top Upgrades"
+      },
+      {
+        "hash": "7621373768462969321",
+        "title": "REG-First Trust Global Funds PLC Net Asset Value(s)"
+      },
+      {
+        "hash": "8751825393627057438",
+        "title": "REG-Bank of New York Mellon FRN Variable Rate Fix"
+      },
+      {
+        "hash": "5975669387545144837",
+        "title": "Notable earnings before Wednesday's open"
+      },
+      {
+        "hash": "7237100797570972418",
+        "title": "Premarket Gainers / Losers as of 9:10 am"
+      },
+      {
+        "hash": "4421609621856326130",
+        "title": "Notable earnings after Monday's close"
+      },
+      {
+        "hash": "97678347010966121",
+        "title": "Stocks That Hit 52-Week Highs On Friday"
+      },
+      {
+        "hash": "18069129386601958442",
+        "title": "Benzinga's Top Initiations"
+      },
+      {
+        "hash": "12772661515452999795",
+        "title": "After Hours Gainers / Losers"
+      },
+      {
+        "hash": "3401414929651620051",
+        "title": "REG-Deutsche Bank AG FRN Variable Rate Fix"
+      },
+      {
+        "hash": "2157879543909238842",
+        "title": "Stocks That Hit 52-Week Lows On Friday"
+      }
+    ],
+    "duration_seconds": 102.55
+  },
+  "multi_company": {
+    "unique_urls_one_ticker": 1528909,
+    "unique_urls_multi_ticker": 684646,
+    "unique_urls_with_ticker": 2213555,
+    "unique_urls_multi_ticker_pct": 30.9297,
+    "unique_titles_one_ticker": 1328643,
+    "unique_titles_multi_ticker": 605903,
+    "unique_titles_with_ticker": 1934546,
+    "unique_titles_multi_ticker_pct": 31.3202,
+    "rows_without_existing_ticker": 1421614
+  },
+  "sentence_transformer_decision": {
+    "category": "OPTIONAL / USE ONLY FOR AMBIGUOUS CASES",
+    "reasoning": "Stock_symbol directly covers most rows, and a lightweight deterministic scan finds possible known-ticker mentions in part of the missing-ticker subset. However, many rows still have no reliable ticker field, so embeddings are not necessary for the core tickered pipeline but may be useful later for ambiguous or unmatched rows after deterministic rules are exhausted.",
+    "ticker_field_coverage_pct": 76.1931,
+    "exploratory_known_ticker_mention_coverage_of_missing_pct": 10.4037,
+    "estimated_deterministic_or_existing_coverage_pct": 78.6699,
+    "estimated_ambiguous_or_unmatched_pct": 21.3301,
+    "coverage_note": "Known-ticker mention coverage is exploratory and may include false positives; it should not be treated as final company matching."
+  },
+  "recommendations": {
+    "keep_fields": [
+      "Date",
+      "Article_title",
+      "Stock_symbol",
+      "Url",
+      "Publisher",
+      "Author",
+      "Article",
+      "Lsa_summary",
+      "Luhn_summary",
+      "Textrank_summary",
+      "Lexrank_summary"
+    ],
+    "ignore_or_deprioritize_fields": [
+      "Unnamed: 0 should not be used as a modeling feature; keep only as source lineage if useful.",
+      "Summary fields should not replace original title/body in sentiment evaluation, but may be useful fallbacks later."
+    ],
+    "deduplication": "Do not blindly drop by URL or title. Exact full-row duplicates are low, but URL/title/body repetition is substantial and often reflects syndication or multi-company association. Deduplicate in a documented staged process.",
+    "missing_stock_symbol": "Keep missing-ticker rows out of company-level scoring until deterministic matching is validated. They may still be useful for corpus-level NLP tests, but should not create company risk scores without a reliable ticker.",
+    "title_only_articles": "Use title-only records in the NLP pipeline. Titles are nearly complete and many rows lack article bodies; excluding title-only rows would discard a large amount of dated, URL-backed news.",
+    "article_body": "When Article body exists, use it carefully with truncation/chunking tests. For missing body rows, use headline-only inference rather than dropping them."
+  },
+  "proposed_clean_nlp_schema": [
+    "news_id",
+    "source_row_id",
+    "date",
+    "timestamp_utc",
+    "ticker",
+    "title",
+    "article_text",
+    "url",
+    "publisher",
+    "author",
+    "text_source_for_sentiment",
+    "company_match_method",
+    "company_match_confidence",
+    "is_duplicate_candidate",
+    "duplicate_group_id"
+  ],
+  "_title_hash_counts_top20": {
+    "2619891107738665876": 5589,
+    "11793709944957910704": 5465,
+    "14018650998974472562": 5163,
+    "8786484873229691503": 5097,
+    "6661803653712174848": 4869,
+    "11644043637051270476": 4680,
+    "8543007385039446292": 4574,
+    "1831113383300267943": 4266,
+    "8228979282459264670": 4106,
+    "5266369136016952099": 4095,
+    "7621373768462969321": 4083,
+    "8751825393627057438": 4006,
+    "5975669387545144837": 3986,
+    "7237100797570972418": 3924,
+    "4421609621856326130": 3772,
+    "97678347010966121": 3667,
+    "18069129386601958442": 3622,
+    "12772661515452999795": 3361,
+    "3401414929651620051": 3244,
+    "2157879543909238842": 3208
+  }
+}

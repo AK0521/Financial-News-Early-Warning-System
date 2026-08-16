@@ -1,0 +1,10 @@
+{
+  "method": "Streaming CSV pass over Url and Stock_symbol only. URLs were represented by 64-bit BLAKE2b hashes to keep memory use bounded; collision risk is negligible for inspection purposes.",
+  "rows_scanned": 15549299,
+  "rows_with_url_and_ticker": 5744672,
+  "unique_url_hashes_with_ticker": 2953850,
+  "url_hashes_with_multiple_tickers": 903529,
+  "extra_url_ticker_links_beyond_first_ticker": 2775993,
+  "same_url_same_ticker_duplicate_rows": 8090,
+  "duration_seconds": 350.34
+}

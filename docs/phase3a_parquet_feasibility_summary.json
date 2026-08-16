@@ -1,0 +1,140 @@
+{
+  "raw_file": {
+    "path": "D:\\Projects\\financial-news-risk-monitor\\data\\raw\\nasdaq_exteral_data.csv",
+    "size_bytes": 23232979597,
+    "size_gib": 21.64,
+    "unchanged_after_test": true
+  },
+  "columns": [
+    "Unnamed: 0",
+    "Date",
+    "Article_title",
+    "Stock_symbol",
+    "Url",
+    "Publisher",
+    "Author",
+    "Article",
+    "Lsa_summary",
+    "Luhn_summary",
+    "Textrank_summary",
+    "Lexrank_summary"
+  ],
+  "sample": {
+    "sample_rows": 100000,
+    "sample_csv_bytes": 300465715,
+    "sample_csv_size_mib": 286.55,
+    "total_rows_scanned": 15549299,
+    "target_rows": 5971447,
+    "phase2_target_rows_reference": 5971447,
+    "malformed_rows": 0,
+    "year_counts": {
+      "2015": 1471301,
+      "2016": 817956,
+      "2017": 515523,
+      "2018": 698590,
+      "2019": 700151,
+      "2020": 351832,
+      "2021": 181623,
+      "2022": 280354,
+      "2023": 954117
+    },
+    "duration_seconds": 1317.73
+  },
+  "disk": {
+    "d_free_before_bytes": 30112227328,
+    "d_free_before_gib": 28.04,
+    "c_free_after_gib": 2.39,
+    "d_free_after_cleanup_gib": 28.04
+  },
+  "parquet_results": [
+    {
+      "compression": "snappy",
+      "path": "D:\\Projects\\financial-news-risk-monitor\\data\\processed\\_tmp_phase3a_parquet\\phase3a_sample_snappy.parquet",
+      "size_bytes": 162974641,
+      "size_mib": 155.42,
+      "compression_ratio_csv_to_parquet": 1.844,
+      "read_back_rows": 100000,
+      "read_back_columns": 12,
+      "schema_columns": [
+        "Unnamed: 0",
+        "Date",
+        "Article_title",
+        "Stock_symbol",
+        "Url",
+        "Publisher",
+        "Author",
+        "Article",
+        "Lsa_summary",
+        "Luhn_summary",
+        "Textrank_summary",
+        "Lexrank_summary"
+      ],
+      "missing_important_columns": [],
+      "estimated_full_2015_2023_size_bytes": 9731944310,
+      "estimated_full_2015_2023_size_gib": 9.06,
+      "estimated_d_free_after_full_dataset_gib": 18.98
+    },
+    {
+      "compression": "zstd",
+      "path": "D:\\Projects\\financial-news-risk-monitor\\data\\processed\\_tmp_phase3a_parquet\\phase3a_sample_zstd.parquet",
+      "size_bytes": 112063845,
+      "size_mib": 106.87,
+      "compression_ratio_csv_to_parquet": 2.681,
+      "read_back_rows": 100000,
+      "read_back_columns": 12,
+      "schema_columns": [
+        "Unnamed: 0",
+        "Date",
+        "Article_title",
+        "Stock_symbol",
+        "Url",
+        "Publisher",
+        "Author",
+        "Article",
+        "Lsa_summary",
+        "Luhn_summary",
+        "Textrank_summary",
+        "Lexrank_summary"
+      ],
+      "missing_important_columns": [],
+      "estimated_full_2015_2023_size_bytes": 6691833110,
+      "estimated_full_2015_2023_size_gib": 6.23,
+      "estimated_d_free_after_full_dataset_gib": 21.81
+    }
+  ],
+  "recommended": {
+    "compression": "zstd",
+    "path": "D:\\Projects\\financial-news-risk-monitor\\data\\processed\\_tmp_phase3a_parquet\\phase3a_sample_zstd.parquet",
+    "size_bytes": 112063845,
+    "size_mib": 106.87,
+    "compression_ratio_csv_to_parquet": 2.681,
+    "read_back_rows": 100000,
+    "read_back_columns": 12,
+    "schema_columns": [
+      "Unnamed: 0",
+      "Date",
+      "Article_title",
+      "Stock_symbol",
+      "Url",
+      "Publisher",
+      "Author",
+      "Article",
+      "Lsa_summary",
+      "Luhn_summary",
+      "Textrank_summary",
+      "Lexrank_summary"
+    ],
+    "missing_important_columns": [],
+    "estimated_full_2015_2023_size_bytes": 6691833110,
+    "estimated_full_2015_2023_size_gib": 6.23,
+    "estimated_d_free_after_full_dataset_gib": 21.81
+  },
+  "safe_to_proceed": "Yes, using Parquet appears safe for full extraction after approval.",
+  "cleanup": {
+    "removed_files": [
+      "D:\\Projects\\financial-news-risk-monitor\\data\\processed\\_tmp_phase3a_parquet\\phase3a_sample_snappy.parquet",
+      "D:\\Projects\\financial-news-risk-monitor\\data\\processed\\_tmp_phase3a_parquet\\phase3a_sample_zstd.parquet"
+    ],
+    "tmp_dir_exists_after_cleanup": false
+  }
+}
